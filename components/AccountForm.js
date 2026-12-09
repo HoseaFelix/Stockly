@@ -1,0 +1,101 @@
+"use client";
+
+import { useEffect, useState } from "react";
+import Link from "next/link";
+import { createUserWithEmailAndPassword, GoogleAuthProvider, OAuthProvider, signInWithEmailAndPassword, signInWithPopup, signOut, updateProfile } from "firebase/auth";
+import { collection, doc, onSnapshot, query, where } from "firebase/firestore";
+import { Apple, ArrowRight, LoaderCircle, LockKeyhole, Mail, UserRound } from "lucide-react";
+import { clientAuth, clientDb, firebaseConfigured } from "../lib/firebase-client";
+import { useAuth } from "./AuthProvider";
+import MarketplaceHeader from "./MarketplaceHeader";
+
+export default function AccountForm() {
+  const { user, loading } = useAuth();
+  const [mode, setMode] = useState("signin");
+  const [name, setName] = useState("");
+  const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
+  const [whatsappNumber, setWhatsappNumber] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
+  const [profileMessage, setProfileMessage] = useState("");
+  const [orders, setOrders] = useState([]);
+
+  useEffect(() => {
+    if (!user || !clientDb) return;
+    return onSnapshot(query(collection(clientDb, "orders"), where("userId", "==", user.uid)), (snapshot) => {
+      setOrders(snapshot.docs.map((item) => ({ id: item.id, ...item.data() })).sort((a, b) => (b.createdAt?.seconds || 0) - (a.createdAt?.seconds || 0)));
+    }, () => setOrders([]));
+  }, [user]);
+
+  useEffect(() => {
+    if (!user || !clientDb) return;
+    return onSnapshot(doc(clientDb, "users", user.uid), (snapshot) => {
+      if (snapshot.exists()) {
+        setName(snapshot.data().name || user.displayName || "");
+        setWhatsappNumber(snapshot.data().whatsappNumber || "");
+      } else if (user.displayName) setName(user.displayName);
+    }, () => setProfileMessage("We couldn’t load your saved details."));
+  }, [user]);
+
+  const submit = async (event) => {
+    event.preventDefault(); setBusy(true); setError("");
+    try {
+      if (mode === "create") {
+        const credential = await createUserWithEmailAndPassword(clientAuth, email.trim(), password);
+        if (name.trim()) await updateProfile(credential.user, { displayName: name.trim() });
+        const response = await fetch("/api/profile", { method: "POST", headers: { "Content-Type": "application/json", Authorization: `Bearer ${await credential.user.getIdToken()}` }, body: JSON.stringify({ name, whatsappNumber }) });
+        const body = await response.json();
+        if (!response.ok) throw new Error(body.error || "Your account was created, but we couldn’t save your WhatsApp number. Please save it from your account page.");
+      } else await signInWithEmailAndPassword(clientAuth, email.trim(), password);
+    } catch (cause) { setError(cause.code === "auth/email-already-in-use" ? "That email already has an account. Sign in instead." : cause.code === "auth/invalid-credential" ? "Email or password is incorrect." : cause.message || "We couldn’t complete that request."); }
+    finally { setBusy(false); }
+  };
+
+  const signInWithSocialProvider = async (providerName) => {
+    setBusy(true); setError("");
+    try {
+      const provider = providerName === "google" ? new GoogleAuthProvider() : new OAuthProvider("apple.com");
+      if (providerName === "apple") {
+        provider.addScope("email");
+        provider.addScope("name");
+      }
+      await signInWithPopup(clientAuth, provider);
+    } catch (cause) {
+      const messages = {
+        "auth/popup-closed-by-user": "The sign-in window was closed before finishing.",
+        "auth/popup-blocked": "Your browser blocked the sign-in window. Allow pop-ups for this site and try again.",
+        "auth/operation-not-allowed": `Enable ${providerName === "google" ? "Google" : "Apple"} in Firebase Authentication to use this option.`,
+        "auth/account-exists-with-different-credential": "An account already exists with this email. Sign in with its original method first.",
+      };
+      setError(messages[cause.code] || cause.message || "We couldn’t complete social sign-in.");
+    } finally { setBusy(false); }
+  };
+
+  const saveDetails = async (event) => {
+    event.preventDefault(); setBusy(true); setProfileMessage("");
+    try {
+      await updateProfile(user, { displayName: name.trim() });
+      const response = await fetch("/api/profile", { method: "POST", headers: { "Content-Type": "application/json", Authorization: `Bearer ${await user.getIdToken()}` }, body: JSON.stringify({ name, whatsappNumber }) });
+      const body = await response.json();
+      if (!response.ok) throw new Error(body.error || "We couldn’t save your details.");
+      setProfileMessage("Your details are saved. Custom order quotes will go to this WhatsApp number.");
+    } catch (cause) { setProfileMessage(cause.message || "We couldn’t save your details."); }
+    finally { setBusy(false); }
+  };
+
+  return <><MarketplaceHeader/><main className="account-page"><section className="account-card"><div className="account-mark"><UserRound size={23}/></div><span className="eyebrow market-eyebrow"><i/> STOCKLY ACCOUNT</span><h1>{user ? `Hello${user.displayName ? `, ${user.displayName}` : ""}.` : mode === "create" ? "Create your account." : "Welcome back."}</h1>
+    {loading ? <p>Checking your account…</p> : user ? <><p>You’re signed in as <b>{user.email}</b>. Your account lets you save orders and receive custom order quotes.</p><div className="account-actions"><Link className="primary-button" href="/">Continue shopping <ArrowRight size={17}/></Link><Link className="simple-link" href="/cart">View basket</Link><button className="account-signout" type="button" onClick={() => signOut(clientAuth)}>Sign out</button></div><section className="profile-details"><h2>Your details</h2><form className="account-form" onSubmit={saveDetails}><label>Full name<div className="input-with-icon"><UserRound size={17}/><input value={name} onChange={(event) => setName(event.target.value)} autoComplete="name" required placeholder="Your name"/></div></label><label>WhatsApp number<div className="input-with-icon"><span className="whatsapp-input-mark">W</span><input type="tel" value={whatsappNumber} onChange={(event) => setWhatsappNumber(event.target.value)} autoComplete="tel" minLength={7} maxLength={25} required placeholder="080 1234 5678"/></div></label><button className="primary-button account-submit" disabled={busy}>{busy ? "Saving…" : "Save details"}</button>{profileMessage && <p className="profile-message" role="status">{profileMessage}</p>}</form></section><section className="account-orders"><h2>Your orders</h2>{orders.length ? orders.map((order) => <Link className="account-order" href={`/orders/${order.id}`} key={order.id}><span><b>Order {order.id.slice(0, 8)}</b><small>{order.items?.length || 0} item types · ₦{Number(order.total || 0).toLocaleString("en-NG")}</small></span><span>{order.status?.replaceAll("_", " ") || "Processing"} <ArrowRight size={14}/></span></Link>) : <p>Your orders will appear here after checkout.</p>}</section></> : !firebaseConfigured ? <div className="setup-notice"><b>Account sign-in is waiting for Firebase setup.</b><p>Add the browser Firebase settings from <code>.env.example</code> to <code>.env.local</code>, then enable your preferred providers in Firebase Authentication.</p></div> : <form className="account-form" onSubmit={submit}>
+      <div className="social-auth-buttons">
+        <button type="button" className="social-auth-button" onClick={() => signInWithSocialProvider("google")} disabled={busy}><span className="google-mark" aria-hidden="true">G</span> Continue with Google</button>
+        <button type="button" className="social-auth-button" onClick={() => signInWithSocialProvider("apple")} disabled={busy}><Apple size={17}/> Continue with Apple</button>
+      </div>
+      <div className="social-auth-divider"><span>or use email</span></div>
+      {mode === "create" && <><label>Full name<div className="input-with-icon"><UserRound size={17}/><input value={name} onChange={(event) => setName(event.target.value)} autoComplete="name" required placeholder="Your name"/></div></label><label>WhatsApp number<div className="input-with-icon"><span className="whatsapp-input-mark">W</span><input type="tel" value={whatsappNumber} onChange={(event) => setWhatsappNumber(event.target.value)} autoComplete="tel" minLength={7} maxLength={25} required placeholder="080 1234 5678"/></div><small className="field-support">We’ll use this number to send custom order prices and delivery updates you request.</small></label></>}
+      <label>Email address<div className="input-with-icon"><Mail size={17}/><input type="email" value={email} onChange={(event) => setEmail(event.target.value)} autoComplete="email" required placeholder="you@example.com"/></div></label>
+      <label>Password<div className="input-with-icon"><LockKeyhole size={17}/><input type="password" minLength={6} value={password} onChange={(event) => setPassword(event.target.value)} autoComplete={mode === "create" ? "new-password" : "current-password"} required placeholder="At least 6 characters"/></div></label>
+      {error && <p className="form-error" role="alert">{error}</p>}<button className="primary-button account-submit" disabled={busy}>{busy ? <><LoaderCircle className="spin" size={17}/> Please wait…</> : <>{mode === "create" ? "Create account" : "Sign in"} <ArrowRight size={17}/></>}</button>
+      <p className="account-switch">{mode === "create" ? "Already have an account?" : "New to Stockly?"} <button type="button" onClick={() => { setMode(mode === "create" ? "signin" : "create"); setError(""); }}>{mode === "create" ? "Sign in" : "Create an account"}</button></p>
+    </form>}
+  </section></main></>;
+}

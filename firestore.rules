@@ -4,6 +4,21 @@ service cloud.firestore {
     match /preregistrations/{registrationId} {
       allow read, write: if false;
     }
+    match /orders/{orderId} {
+      allow get, list: if request.auth != null
+        && (resource.data.userId == request.auth.uid
+          || (resource.data.assignedRiderId == request.auth.uid
+            && request.auth.token.role == 'rider'));
+      allow create, update, delete: if false;
+    }
+    match /users/{userId} {
+      allow get: if request.auth != null && request.auth.uid == userId;
+      allow list, create, update, delete: if false;
+    }
+    match /customOrders/{customOrderId} {
+      allow get, list: if request.auth != null && resource.data.userId == request.auth.uid;
+      allow create, update, delete: if false;
+    }
     match /{document=**} {
       allow read, write: if false;
     }

@@ -1,72 +1,87 @@
-# STOCKLY pre-launch
+# Stockly marketplace
 
-A pre-launch landing page and survey for STOCKLY, an upcoming grocery shopping and delivery service for Osogbo, Osun State. The service is not yet operational and the category cards are not a live catalogue.
+Stockly is a grocery marketplace prototype for Osogbo. The home page lists local market goods and searches every market and store product. `/stores` is a store directory; each store opens its own `/stores/[storeSlug]` storefront. A custom order page accepts shopping lists for manual price checks and WhatsApp quotes. Product, store, price-range and delivery-fee data live in `data/catalog.js` so the catalogue can be edited in one place.
 
-## Prerequisites
+## Run locally
 
-- Node.js 20 or newer and npm
-- A Firebase project with Cloud Firestore enabled for real survey submissions
-
-## Install and run locally
+Use Node.js 20 or newer.
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000). The landing page, privacy page and questionnaire work without Firebase credentials, but submitting a questionnaire will show a configuration error until valid server credentials are added. No fake submission is recorded or shown as successful.
+Open `http://localhost:3000`.
 
-Useful scripts:
+## Edit the catalogue and prices
 
-```bash
-npm run build
-npm run lint
-npm start
-```
+Open `data/catalog.js`:
+
+- Add/edit local market items in `marketGoods`.
+- Add/edit stores in `stores`; each store has its own `goods` array and banner image URL.
+- Each store has a unique `slug` used in its storefront URL. Keep it URL-friendly and unique.
+- Add images under `public/` and refer to them as `/filename.jpg`, or use a suitable image URL.
+- Fill `priceRange.min` and `priceRange.max` (NGN) for the price band shown on a product card.
+- Fill `checkoutPrice` with the actual per-unit NGN amount used for payment. Leave it `null` until the price is confirmed.
+- Set `deliveryFee` to the delivery fee in NGN.
+
+The checkout remains disabled until every item in the basket has a positive `checkoutPrice` and `deliveryFee` is set. For now, every sample product and the delivery fee intentionally have blank prices. The server recalculates totals from this file; it does not trust prices sent by the browser. The OPay request uses NGN minor units (kobo).
+
+## Custom shopping lists
+
+Account creation supports Email/Password, Google, and Apple. Email registration requests a customer name and WhatsApp number; social sign-in customers add those details in their account after signing in. A signed-in customer can submit a list, delivery neighbourhood and optional notes at `/custom-order`. The request is saved in Firestore’s `customOrders` collection with the customer’s saved WhatsApp number. Your team must manually review the request, check live market prices/availability, then send the quote using WhatsApp. Stockly does not send WhatsApp messages automatically and does not charge for a custom list.
 
 ## Firebase setup
 
-1. Create a Firebase project in the Firebase console.
-2. Create/enable the project's Cloud Firestore database.
-3. In Firestore, start in production mode. Deploy the restrictive rules in `firestore.rules` using the Firebase CLI (`firebase deploy --only firestore:rules`) after selecting the correct project. The rules deny all direct client reads and writes; submissions are performed only by the trusted server using Admin SDK credentials.
-4. In Firebase project settings, create a service account key for the server. Keep the downloaded key private and do not commit it.
-5. Copy `.env.example` to `.env.local` and fill the server-only variables:
+1. Create a Firebase project and register a Web App in Project Settings.
+2. Enable the desired providers under **Authentication → Sign-in method** (Email/Password, Google, and Apple are supported on `/account`).
+3. Create a Cloud Firestore database.
+4. Copy `.env.example` to `.env.local`. Fill in the `NEXT_PUBLIC_FIREBASE_*` values from the Web App config.
+5. Create a service account for server-side Firebase Admin access. Set `FIREBASE_PROJECT_ID`, `FIREBASE_CLIENT_EMAIL`, and `FIREBASE_PRIVATE_KEY` in `.env.local`. Keep the private key server-only; never add a `NEXT_PUBLIC_` prefix.
+6. Install the Firebase CLI, select the project with `firebase use --add`, then deploy `firestore.rules` with `firebase deploy --only firestore:rules`. Orders can only be read by their customer or assigned rider. Customers can read their own account and custom-order request. Browser-side writes are denied; trusted server routes write profiles, orders and custom order requests.
+7. Set Firebase and OPay secrets as environment variables in your hosting provider too. Restart the development server after changing `.env.local`.
 
-   - `FIREBASE_PROJECT_ID`: Firebase project ID.
-   - `FIREBASE_CLIENT_EMAIL`: service account `client_email`.
-   - `FIREBASE_PRIVATE_KEY`: service account `private_key`, including its `BEGIN/END PRIVATE KEY` lines. Either use escaped `\n` characters in a single-line value or a quoted multiline value. The server normalizes escaped newlines.
+Firebase Authentication handles account credentials. The Firestore `users` collection stores account name and WhatsApp number. The `orders` collection stores order items and price snapshots, customer contact, delivery address and map pin, payment state, rider assignment and live rider coordinates. The `customOrders` collection stores submitted shopping lists, delivery area, notes and WhatsApp contact for manual quotes.
 
-The Admin SDK configuration is in `lib/firebase-admin.js`. Credentials are never exposed in browser code. This app does not use Firebase's browser SDK, so no `NEXT_PUBLIC_FIREBASE_*` settings are required. Never place service account values in `NEXT_PUBLIC_` variables. `.env.local` and `.env*` files are ignored by Git.
+## OPay setup
 
-## Verify submissions
+1. Create and activate an OPay merchant account with online cashier access. Ask OPay to confirm your account is enabled for Nigeria NGN web checkout.
+2. In OPay’s API Keys & Webhooks section, copy the merchant ID, public key and private/secret key into `OPAY_MERCHANT_ID`, `OPAY_PUBLIC_KEY`, and `OPAY_SECRET_KEY`.
+3. Leave `OPAY_ENV=sandbox` while integrating. The server creates an OPay hosted Cashier session and redirects the customer to its `cashierUrl`. Payment callbacks are signature-checked and cross-verified with OPay’s payment-status endpoint before marking the order paid.
+4. Deploy the site to a public HTTPS URL and set `APP_BASE_URL` to that exact origin (no trailing slash). In OPay’s dashboard, set the callback/webhook URL to `https://YOUR_DOMAIN/api/payments/opay/callback`.
+5. Complete OPay sandbox end-to-end verification. Switch `OPAY_ENV=live` and use live merchant keys only after OPay enables production checkout and you have validated the live configuration.
 
-1. Start the development server and open `/pre-register`.
-2. Complete the nine survey questions and optional contact details. The survey navigation preserves entered answers.
-3. Before configuring Firebase, submit once to confirm the helpful development-only missing-credentials state. The form retains responses and does not claim success.
-4. After adding valid service credentials, submit a valid response. The success screen appears only after Firestore confirms the write.
-5. In Firebase Console → Firestore Database, inspect the `preregistrations` collection. Records use random IDs and server-generated timestamps.
-6. To check invalid payload handling, send an invalid POST to `/api/preregistrations` (for example `{}`); it should return HTTP 400. The API rejects unknown fields, invalid options, conflicting selections, and missing notification contact details.
+Do not put OPay keys in browser code, public environment variables, source control, or screenshots. The hosted payment form keeps card details out of Stockly.
 
-The route applies an in-process limit of five requests per IP per ten-minute window as a basic abuse barrier. This memory-based limit is per server process/instance and is not distributed; use a shared rate limiter (for example Redis/Upstash) for production scaling. Consider Firebase App Check or a CAPTCHA if abuse becomes a concern.
+## Location and rider tracking
 
-## Data and privacy
+The checkout map is based on OpenStreetMap tiles and browser geolocation. Customers must choose or pin a delivery point. Browser geolocation requires customer permission and a secure HTTPS context in production. Customers can view the saved drop-off point and the assigned rider’s latest shared location on `/orders/[orderId]`.
 
-Documents are stored in `preregistrations` with survey answers, the requested contact details when notifications are selected, a marketing consent boolean, and a server timestamp for the consent when provided. Contact details are omitted when a respondent declines notifications. There is no public list or read endpoint. Review `app/privacy/page.js` before launch and replace the clearly marked business privacy contact placeholder.
+To onboard a rider, create an Email/Password Firebase account and copy their UID from Firebase Authentication. With server Admin credentials in `.env.local`, run `npm run rider:enable -- RIDER_FIREBASE_UID`; the included trusted Admin SDK script sets their `{ "role": "rider" }` custom claim. Then set that UID as `assignedRiderId` on the correct order document in Firestore and set its status to `rider_assigned`. The rider signs out and back in, opens `/rider`, enters the assigned order ID, and starts sharing location. The rider route checks the custom claim and order assignment before it accepts a GPS update.
 
-The collection can later be exported from Firebase Console or with an authenticated Admin SDK script for analysis. Keep exports access-controlled and remove them when no longer needed. Do not create a public dashboard over registration records.
+You still need an operations process to review orders, assign riders, change order stages, handle substitutions/refunds, and support delivery problems. That dispatch/admin dashboard and rider onboarding interface are not included yet. The current rider console is a basic location-sharing screen, not a complete delivery app. For a public launch, choose a commercial map-tile provider or review OpenStreetMap tile usage limits and attribution requirements; the public OSM tile service is not a guaranteed high-volume hosting service.
 
-## Deployment and launch checklist
+## Before taking real orders
 
-- Add `FIREBASE_PROJECT_ID`, `FIREBASE_CLIENT_EMAIL`, and `FIREBASE_PRIVATE_KEY` as server-side environment variables in Vercel or your hosting provider. Do not add them to client-exposed environment variables.
-- Deploy `firestore.rules` to the same Firebase project.
-- Replace `[REPLACE WITH STOCKLY PRIVACY EMAIL OR CONTACT DETAILS]` in the privacy page with a business-controlled contact method.
-- Review data retention, deletion requests, and the privacy policy for your actual operating practices before launch.
-- If deploying multiple instances, replace the in-memory rate limiter with a shared store. The current limiter resets on process restart and does not coordinate across instances.
-- Confirm Firestore billing, service account permissions, deployment environment variables, and the production build in the hosting project.
+- Fill in every product `priceRange` and `checkoutPrice`, and set a confirmed `deliveryFee` in `data/catalog.js`.
+- Add final product and store banner photos to `public/` and replace the sample remote image URLs if desired.
+- Add valid Firebase Web App and Admin credentials to local and production environments. Deploy Firestore security rules.
+- Complete OPay merchant activation, configure sandbox and live keys, callback URL and HTTPS domain, then verify payments end to end.
+- Create the first rider account, grant the `rider` custom claim, and agree on the manual dispatch process.
+- Replace the privacy contact placeholder in `app/privacy/page.js`; review privacy, retention, refunds and customer support practices for the actual business.
+- Decide delivery zones, delivery hours, substitutions, cancellation/refund rules and how out-of-stock goods are handled.
+- Set up production monitoring, backups, Firebase billing alerts and an abuse/rate-limiting service for public APIs.
 
 ## Routes
 
-- `/` — landing page
-- `/pre-register` — multi-step questionnaire
-- `/privacy` — privacy policy
-- `POST /api/preregistrations` — validated server-side Firestore submission
+- `/` — local market catalogue and cross-store search
+- `/stores` — store directory
+- `/stores/[storeSlug]` — the selected store’s separate storefront
+- `/custom-order` — submit a custom shopping list for a WhatsApp quote
+- `/account` — create account and sign in
+- `/cart` — basket
+- `/checkout` — delivery details, map pin and OPay handoff
+- `/orders/[orderId]` — customer order status and rider map
+- `/rider` — rider location-sharing console
+- `/privacy` — marketplace privacy policy draft
+- `/pre-register` — redirects to `/account` for old links
