@@ -67,3 +67,21 @@
 .market-cta>div>p{max-width:430px;margin:8px 0 0;color:#66766a;font-size:10px;line-height:1.6}
 @media(max-width:950px){.store-directory-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){.market-nav{height:58px}.market-nav a{font-size:9px}.store-directory-grid{grid-template-columns:1fr;gap:11px}.store-directory-card{display:grid;grid-template-columns:38% 1fr;min-height:128px}.store-directory-image{height:100%;min-height:128px}.store-directory-info{align-items:flex-start;flex-direction:column;padding:14px}.store-directory-info h2{font-size:15px}.store-front-page{padding:25px 18px 78px}.store-front-hero{min-height:205px;margin-top:10px;padding:19px}.store-front-hero h1{font-size:36px;letter-spacing:-2px}.store-front-hero p{font-size:10px}.store-front-count{min-width:70px;padding:9px}.store-front-count b{font-size:19px}.store-front-count span{font-size:8px}.store-front-catalogue{padding-top:31px}.custom-order-page{padding:37px 18px 82px}.custom-order-intro h1{font-size:39px;letter-spacing:-2px}.custom-order-intro>p{font-size:10px}.custom-order-form{padding:18px}.custom-signin-card,.custom-success{padding:25px 19px}.market-cta>div>p{font-size:9px}}
+
+/* Responsive navigation and profile address fields */
+.menu-toggle{display:none;width:40px;height:40px;align-items:center;justify-content:center;border:1px solid var(--market-line);border-radius:8px;background:#fff;color:var(--market-deep);cursor:pointer}
+.mobile-profile-link{display:none}
+.profile-hint{margin:8px 0 16px;color:var(--market-muted);font-size:11px;line-height:1.5}
+.address-input{padding-left:12px!important}
+@media(max-width:800px){
+  .market-header{position:sticky}
+  .market-header-inner{position:relative}
+  .menu-toggle{display:inline-flex;order:3}
+  .header-actions{order:2;margin-left:auto;margin-right:10px}
+  .market-nav,.market-nav-open{position:absolute;top:calc(100% + 1px);right:12px;bottom:auto;left:12px;z-index:40;height:auto;display:none;align-items:stretch;gap:0;padding:8px;border:1px solid var(--market-line);border-radius:0 0 12px 12px;background:#fffefa;box-shadow:0 12px 24px #1c352512;backdrop-filter:blur(16px)}
+  .market-nav-open{display:flex;flex-direction:column}
+  .market-nav a{display:flex;align-items:center;gap:9px;min-height:44px;padding:0 12px;border-radius:7px;font-size:13px}
+  .market-nav a:hover{background:#f0f4ed}
+  .mobile-profile-link{display:flex!important;border-top:1px solid var(--market-line);margin-top:5px;padding-top:5px!important}
+}
+@media(max-width:420px){.market-header-inner{padding-right:12px;padding-left:12px}.market-brand{font-size:19px}.market-brand img{width:31px;height:31px}.header-actions{gap:5px;margin-right:7px}.header-account,.header-cart{width:36px;padding:0}.menu-toggle{width:36px;height:36px}}
