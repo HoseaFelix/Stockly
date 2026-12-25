@@ -1,0 +1,1438 @@
+{
+  "generatedAt": "2026-12-25T18:20:45.192Z",
+  "successful": [
+    {
+      "old": "/founders/yinka-bamidele.jpg",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222344/stockly-migration/public/founders/yinka-bamidele-ed68bb664d4f18ee.jpg",
+      "publicId": "stockly-migration/public/founders/yinka-bamidele-ed68bb664d4f18ee",
+      "assetId": "2d4328da9607233d1e52c321bc16658a"
+    },
+    {
+      "old": "/founders/hosea-okoroafor.jpg",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222346/stockly-migration/public/founders/hosea-okoroafor-2982cdb2a781711f.jpg",
+      "publicId": "stockly-migration/public/founders/hosea-okoroafor-2982cdb2a781711f",
+      "assetId": "e21ac40fec045a7a08644c7e1251d3b0"
+    },
+    {
+      "old": "/Stockly images/alpenliebe.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222346/stockly-migration/public/Stockly_images/alpenliebe-00212bb207d30a18.png",
+      "publicId": "stockly-migration/public/Stockly_images/alpenliebe-00212bb207d30a18",
+      "assetId": "533d4ca0f6172a2863dca0fa4265e523"
+    },
+    {
+      "old": "/Stockly images/besensesnaitarypad.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222349/stockly-migration/public/Stockly_images/besensesnaitarypad-85a27e70777faa38.png",
+      "publicId": "stockly-migration/public/Stockly_images/besensesnaitarypad-85a27e70777faa38",
+      "assetId": "733052aa61c0a454b30c0009f9c93833"
+    },
+    {
+      "old": "/Stockly images/BournVitaFooddring380g.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222351/stockly-migration/public/Stockly_images/BournVitaFooddring380g-5efbeebc1beece0d.png",
+      "publicId": "stockly-migration/public/Stockly_images/BournVitaFooddring380g-5efbeebc1beece0d",
+      "assetId": "1e03982357fe9474e9fb7402714559dd"
+    },
+    {
+      "old": "/Stockly images/besensestarpack.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222354/stockly-migration/public/Stockly_images/besensestarpack-eb440ddf2fcb7b9a.png",
+      "publicId": "stockly-migration/public/Stockly_images/besensestarpack-eb440ddf2fcb7b9a",
+      "assetId": "953fbdb249aaa2578d95445f7a9b38aa"
+    },
+    {
+      "old": "/Stockly images/cadburybournvitacan800g.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222353/stockly-migration/public/Stockly_images/cadburybournvitacan800g-dd0b2f2c42d6d956.png",
+      "publicId": "stockly-migration/public/Stockly_images/cadburybournvitacan800g-dd0b2f2c42d6d956",
+      "assetId": "2051d14544c9ebe4f9ec5b4d0cadc148"
+    },
+    {
+      "old": "/Stockly images/cadburybuttermint (2).png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222357/stockly-migration/public/Stockly_images/cadburybuttermint_2_-9fd63cfd09e0871b.png",
+      "publicId": "stockly-migration/public/Stockly_images/cadburybuttermint_2_-9fd63cfd09e0871b",
+      "assetId": "aab6e1a175f2b24f798d13f26e0f7485"
+    },
+    {
+      "old": "/Stockly images/cadburybuttermint.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222358/stockly-migration/public/Stockly_images/cadburybuttermint-87cbb5f585984010.png",
+      "publicId": "stockly-migration/public/Stockly_images/cadburybuttermint-87cbb5f585984010",
+      "assetId": "f2560a1eaf24518e76cfc59e88404080"
+    },
+    {
+      "old": "/Stockly images/cadburyhotchocolate3-in-1.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222361/stockly-migration/public/Stockly_images/cadburyhotchocolate3-in-1-3d56a6224ce19c94.png",
+      "publicId": "stockly-migration/public/Stockly_images/cadburyhotchocolate3-in-1-3d56a6224ce19c94",
+      "assetId": "02c1b3e22c2711553e3c7b853c387048"
+    },
+    {
+      "old": "/Stockly images/cerelacInstantcerealmilkpc.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222361/stockly-migration/public/Stockly_images/cerelacInstantcerealmilkpc-6cf194383778a68f.png",
+      "publicId": "stockly-migration/public/Stockly_images/cerelacInstantcerealmilkpc-6cf194383778a68f",
+      "assetId": "c11b3b74229c611e6716df21b6b1ee6a"
+    },
+    {
+      "old": "/Stockly images/checkers3-in-1milkcustard.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222364/stockly-migration/public/Stockly_images/checkers3-in-1milkcustard-6c7fda247c6e8676.png",
+      "publicId": "stockly-migration/public/Stockly_images/checkers3-in-1milkcustard-6c7fda247c6e8676",
+      "assetId": "49a6bb0e3906ad937c60af79d4b663a7"
+    },
+    {
+      "old": "/Stockly images/checkerscustardpowderpc.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222366/stockly-migration/public/Stockly_images/checkerscustardpowderpc-93e049d31e85be19.png",
+      "publicId": "stockly-migration/public/Stockly_images/checkerscustardpowderpc-93e049d31e85be19",
+      "assetId": "631e1d0037d4bdaa93a203320cca7606"
+    },
+    {
+      "old": "/Stockly images/checkers3-in-1milkcustardpc.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222367/stockly-migration/public/Stockly_images/checkers3-in-1milkcustardpc-455609864827fa10.png",
+      "publicId": "stockly-migration/public/Stockly_images/checkers3-in-1milkcustardpc-455609864827fa10",
+      "assetId": "57ca635c7c65b91e5029a927057166f4"
+    },
+    {
+      "old": "/Stockly images/checkersCustardpowdervanilla1kg.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222369/stockly-migration/public/Stockly_images/checkersCustardpowdervanilla1kg-8d3a8d6c39fb28db.png",
+      "publicId": "stockly-migration/public/Stockly_images/checkersCustardpowdervanilla1kg-8d3a8d6c39fb28db",
+      "assetId": "bae0862470492016c67552df45d2ed63"
+    },
+    {
+      "old": "/Stockly images/checkersCustardpowdervanilla400g.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222373/stockly-migration/public/Stockly_images/checkersCustardpowdervanilla400g-e9ed923da6931a77.png",
+      "publicId": "stockly-migration/public/Stockly_images/checkersCustardpowdervanilla400g-e9ed923da6931a77",
+      "assetId": "a1624a4b2fe512507e939e704dd6d920"
+    },
+    {
+      "old": "/Stockly images/checkersCustardPowdervanillacan400g.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222376/stockly-migration/public/Stockly_images/checkersCustardPowdervanillacan400g-684ec61da502015e.png",
+      "publicId": "stockly-migration/public/Stockly_images/checkersCustardPowdervanillacan400g-684ec61da502015e",
+      "assetId": "ed2c98ce500719c65f36ebe532ce815e"
+    },
+    {
+      "old": "/Stockly images/checkerscustardpowdervanillacan2kg.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222378/stockly-migration/public/Stockly_images/checkerscustardpowdervanillacan2kg-71408023a73ec05a.png",
+      "publicId": "stockly-migration/public/Stockly_images/checkerscustardpowdervanillacan2kg-71408023a73ec05a",
+      "assetId": "f0cf028cfe8a1420280e13c8ac6200f9"
+    },
+    {
+      "old": "/Stockly images/checkersmilkcustard3-in-1can400g.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222379/stockly-migration/public/Stockly_images/checkersmilkcustard3-in-1can400g-e9975f269c7bd7eb.png",
+      "publicId": "stockly-migration/public/Stockly_images/checkersmilkcustard3-in-1can400g-e9975f269c7bd7eb",
+      "assetId": "5479bcd091da750cda0e54a3fcb83ea7"
+    },
+    {
+      "old": "/Stockly images/checkersmillkcustard3-in-1can1.5kg.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222380/stockly-migration/public/Stockly_images/checkersmillkcustard3-in-1can1.5kg-13a6ebdd8ddad90b.png",
+      "publicId": "stockly-migration/public/Stockly_images/checkersmillkcustard3-in-1can1.5kg-13a6ebdd8ddad90b",
+      "assetId": "2c462dd852f6df2d8adee60f75ecfc65"
+    },
+    {
+      "old": "/Stockly images/checkersmillkcustard3-in-1can1kg.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222382/stockly-migration/public/Stockly_images/checkersmillkcustard3-in-1can1kg-95ecd078b5117f10.png",
+      "publicId": "stockly-migration/public/Stockly_images/checkersmillkcustard3-in-1can1kg-95ecd078b5117f10",
+      "assetId": "5281e3e9fe71a62a3f710523b34c9e59"
+    },
+    {
+      "old": "/Stockly images/chickenflavor20c.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222384/stockly-migration/public/Stockly_images/chickenflavor20c-7f67033a82819ee4.png",
+      "publicId": "stockly-migration/public/Stockly_images/chickenflavor20c-7f67033a82819ee4",
+      "assetId": "5c4f4cb781f19fdf2e40b6018181aca6"
+    },
+    {
+      "old": "/Stockly images/chickenFlavor25c.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222386/stockly-migration/public/Stockly_images/chickenFlavor25c-6e3798f2ec73efe3.png",
+      "publicId": "stockly-migration/public/Stockly_images/chickenFlavor25c-6e3798f2ec73efe3",
+      "assetId": "e80052df1a5bfb5085f3205c247a53e5"
+    },
+    {
+      "old": "/Stockly images/chickenFlavor100c.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222385/stockly-migration/public/Stockly_images/chickenFlavor100c-db05c78fbaac5b93.png",
+      "publicId": "stockly-migration/public/Stockly_images/chickenFlavor100c-db05c78fbaac5b93",
+      "assetId": "1e1423751a3ac637f3e179477ad34aa6"
+    },
+    {
+      "old": "/Stockly images/chickenFlavor80c.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222388/stockly-migration/public/Stockly_images/chickenFlavor80c-01520128740a285b.png",
+      "publicId": "stockly-migration/public/Stockly_images/chickenFlavor80c-01520128740a285b",
+      "assetId": "21de6cf64414919897fbee33d107648c"
+    },
+    {
+      "old": "/Stockly images/cowbellmilk.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222390/stockly-migration/public/Stockly_images/cowbellmilk-b68087f4507b23d7.png",
+      "publicId": "stockly-migration/public/Stockly_images/cowbellmilk-b68087f4507b23d7",
+      "assetId": "5dfc284a5a11daac7ea7ca42eef3b1d4"
+    },
+    {
+      "old": "/Stockly images/cowbellmilkrefill320g.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222392/stockly-migration/public/Stockly_images/cowbellmilkrefill320g-bac25ea55c73e9c3.png",
+      "publicId": "stockly-migration/public/Stockly_images/cowbellmilkrefill320g-bac25ea55c73e9c3",
+      "assetId": "883dcacdabfad4603af2a65bf6733d36"
+    },
+    {
+      "old": "/Stockly images/crownPremiumSpaghettiSlim.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222394/stockly-migration/public/Stockly_images/crownPremiumSpaghettiSlim-e13bfd13b89a2646.png",
+      "publicId": "stockly-migration/public/Stockly_images/crownPremiumSpaghettiSlim-e13bfd13b89a2646",
+      "assetId": "124d79ffc4613d53482933383f106059"
+    },
+    {
+      "old": "/Stockly images/cowbellchocolatepc.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222394/stockly-migration/public/Stockly_images/cowbellchocolatepc-41b547748a54fb55.png",
+      "publicId": "stockly-migration/public/Stockly_images/cowbellchocolatepc-41b547748a54fb55",
+      "assetId": "c55769a4f0e457c3e02c71b4fb77fdd3"
+    },
+    {
+      "old": "/Stockly images/DangotePastaSpaghettiSlim.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222397/stockly-migration/public/Stockly_images/DangotePastaSpaghettiSlim-cb8b19b7e61ce8c1.png",
+      "publicId": "stockly-migration/public/Stockly_images/DangotePastaSpaghettiSlim-cb8b19b7e61ce8c1",
+      "assetId": "ecf013c61730a2143f9674b7e9ac4127"
+    },
+    {
+      "old": "/Stockly images/danochocolate.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222399/stockly-migration/public/Stockly_images/danochocolate-e51a1ed66405c598.png",
+      "publicId": "stockly-migration/public/Stockly_images/danochocolate-e51a1ed66405c598",
+      "assetId": "c18c340820e844888df05f8f7dbbfca4"
+    },
+    {
+      "old": "/Stockly images/danoCoolcowMikrefill320g.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222401/stockly-migration/public/Stockly_images/danoCoolcowMikrefill320g-b7b7361975f1087a.png",
+      "publicId": "stockly-migration/public/Stockly_images/danoCoolcowMikrefill320g-b7b7361975f1087a",
+      "assetId": "e568d7493344f310c40e8aac9bcd1863"
+    },
+    {
+      "old": "/Stockly images/demannasardine.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222403/stockly-migration/public/Stockly_images/demannasardine-c0262f9c22e5639c.png",
+      "publicId": "stockly-migration/public/Stockly_images/demannasardine-c0262f9c22e5639c",
+      "assetId": "c667f0a848b790e9bc59a2c6bfea85da"
+    },
+    {
+      "old": "/Stockly images/danocoolcowmilk.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222403/stockly-migration/public/Stockly_images/danocoolcowmilk-abb869bc5e78392e.png",
+      "publicId": "stockly-migration/public/Stockly_images/danocoolcowmilk-abb869bc5e78392e",
+      "assetId": "998752cc0ffbed7cc6e532902d83205a"
+    },
+    {
+      "old": "/Stockly images/Geisha.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222404/stockly-migration/public/Stockly_images/Geisha-45e888d4386e4fa6.png",
+      "publicId": "stockly-migration/public/Stockly_images/Geisha-45e888d4386e4fa6",
+      "assetId": "c09eef3c04b0cceac64a0cb9f1cabf30"
+    },
+    {
+      "old": "/Stockly images/GinoDriedThyme.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222406/stockly-migration/public/Stockly_images/GinoDriedThyme-d356f97fe80e14f9.png",
+      "publicId": "stockly-migration/public/Stockly_images/GinoDriedThyme-d356f97fe80e14f9",
+      "assetId": "c9d569f802803b49bf8496c95441b828"
+    },
+    {
+      "old": "/Stockly images/ginomax25c.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222409/stockly-migration/public/Stockly_images/ginomax25c-8f280df0caaeec82.png",
+      "publicId": "stockly-migration/public/Stockly_images/ginomax25c-8f280df0caaeec82",
+      "assetId": "daa54db947b9b2b6549dad2b005fefba"
+    },
+    {
+      "old": "/Stockly images/GinoRedHotPepperPowder.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222411/stockly-migration/public/Stockly_images/GinoRedHotPepperPowder-b735ec94968761c9.png",
+      "publicId": "stockly-migration/public/Stockly_images/GinoRedHotPepperPowder-b735ec94968761c9",
+      "assetId": "24c6f9e8c1bd36f310b04fbb7ba1a2ef"
+    },
+    {
+      "old": "/Stockly images/goldenMourn300g.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222416/stockly-migration/public/Stockly_images/goldenMourn300g-dc81e04de681fbda.png",
+      "publicId": "stockly-migration/public/Stockly_images/goldenMourn300g-dc81e04de681fbda",
+      "assetId": "6ce1816538aa6a1152346c09faea579c"
+    },
+    {
+      "old": "/Stockly images/goldenmourn3-in-145g.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222418/stockly-migration/public/Stockly_images/goldenmourn3-in-145g-71ba4a8aa6decdc8.png",
+      "publicId": "stockly-migration/public/Stockly_images/goldenmourn3-in-145g-71ba4a8aa6decdc8",
+      "assetId": "f1b5a05a44a519d98805f2a05e6ee7b5"
+    },
+    {
+      "old": "/Stockly images/goldenMourn650g.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222423/stockly-migration/public/Stockly_images/goldenMourn650g-b051cbaa486cb20d.png",
+      "publicId": "stockly-migration/public/Stockly_images/goldenMourn650g-b051cbaa486cb20d",
+      "assetId": "b28281ddba29ce39fcd136225c678d9a"
+    },
+    {
+      "old": "/Stockly images/goldenMourn900g.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222425/stockly-migration/public/Stockly_images/goldenMourn900g-8026efd34184413c.png",
+      "publicId": "stockly-migration/public/Stockly_images/goldenMourn900g-8026efd34184413c",
+      "assetId": "3b491368b9fb755c372318682310ea25"
+    },
+    {
+      "old": "/Stockly images/goldenmournreload.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222438/stockly-migration/public/Stockly_images/goldenmournreload-2ac807c954b262ed.png",
+      "publicId": "stockly-migration/public/Stockly_images/goldenmournreload-2ac807c954b262ed",
+      "assetId": "bbbb381474a3d90c852b012a5dca1e79"
+    },
+    {
+      "old": "/Stockly images/goldenpennymacaroni200g.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222441/stockly-migration/public/Stockly_images/goldenpennymacaroni200g-51422cc922066b56.png",
+      "publicId": "stockly-migration/public/Stockly_images/goldenpennymacaroni200g-51422cc922066b56",
+      "assetId": "bb3111a32e754122f4b942aa48b405cc"
+    },
+    {
+      "old": "/Stockly images/goldenpennymacaroni500g.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222447/stockly-migration/public/Stockly_images/goldenpennymacaroni500g-4aa2b7bd7bc5a736.png",
+      "publicId": "stockly-migration/public/Stockly_images/goldenpennymacaroni500g-4aa2b7bd7bc5a736",
+      "assetId": "7c29775e49ead86a3df3c2c973cee604"
+    },
+    {
+      "old": "/Stockly images/GoldenPennyPastaSpaghetti.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222449/stockly-migration/public/Stockly_images/GoldenPennyPastaSpaghetti-a99b8e8ceec9e02b.png",
+      "publicId": "stockly-migration/public/Stockly_images/GoldenPennyPastaSpaghetti-a99b8e8ceec9e02b",
+      "assetId": "e6031f4ea14bd3bf744e637f942a3587"
+    },
+    {
+      "old": "/Stockly images/GoldenPennyInstantNoodlesChickenFlavor.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222449/stockly-migration/public/Stockly_images/GoldenPennyInstantNoodlesChickenFlavor-9bab9dbea03617fe.png",
+      "publicId": "stockly-migration/public/Stockly_images/GoldenPennyInstantNoodlesChickenFlavor-9bab9dbea03617fe",
+      "assetId": "d6015f8f27b7cc83914ef8999c452321"
+    },
+    {
+      "old": "/Stockly images/goodEarthHotPeppePowder.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222454/stockly-migration/public/Stockly_images/goodEarthHotPeppePowder-9519be8734cb2b9a.png",
+      "publicId": "stockly-migration/public/Stockly_images/goodEarthHotPeppePowder-9519be8734cb2b9a",
+      "assetId": "9d4b161ad70ee60567105b064027d9e5"
+    },
+    {
+      "old": "/Stockly images/GoodEarthAtarodo.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222454/stockly-migration/public/Stockly_images/GoodEarthAtarodo-9c8b8ebadfe699ea.png",
+      "publicId": "stockly-migration/public/Stockly_images/GoodEarthAtarodo-9c8b8ebadfe699ea",
+      "assetId": "3d08d855b8c6f201b06b59112a830d12"
+    },
+    {
+      "old": "/Stockly images/holladiamilk50g.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222454/stockly-migration/public/Stockly_images/holladiamilk50g-db8a930ca62dd799.png",
+      "publicId": "stockly-migration/public/Stockly_images/holladiamilk50g-db8a930ca62dd799",
+      "assetId": "df8ad2149fb31fcac8759a698e0ec2a6"
+    },
+    {
+      "old": "/Stockly images/IMG_0025.heic",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222457/stockly-migration/public/Stockly_images/IMG_0025-13e0ea1fb809d03f.heic",
+      "publicId": "stockly-migration/public/Stockly_images/IMG_0025-13e0ea1fb809d03f",
+      "assetId": "5b03b2c9e51d784e88b71fd149222572"
+    },
+    {
+      "old": "/Stockly images/honeywellspaghettislim.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222457/stockly-migration/public/Stockly_images/honeywellspaghettislim-fcc13f7378b0045d.png",
+      "publicId": "stockly-migration/public/Stockly_images/honeywellspaghettislim-fcc13f7378b0045d",
+      "assetId": "3a27a6780363645bda50ca61bd4be301"
+    },
+    {
+      "old": "/Stockly images/IMG_0028 Background Removed.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222459/stockly-migration/public/Stockly_images/IMG_0028_Background_Removed-3cbb43fed349a8a0.png",
+      "publicId": "stockly-migration/public/Stockly_images/IMG_0028_Background_Removed-3cbb43fed349a8a0",
+      "assetId": "3310570fc09a74e2575d839deef18fa4"
+    },
+    {
+      "old": "/Stockly images/IMG_0075 Background Removed.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222460/stockly-migration/public/Stockly_images/IMG_0075_Background_Removed-ff0976204c22dedd.png",
+      "publicId": "stockly-migration/public/Stockly_images/IMG_0075_Background_Removed-ff0976204c22dedd",
+      "assetId": "953c9c1d7a5f927a0650f1557f974c11"
+    },
+    {
+      "old": "/Stockly images/IMG_9999 Background Removed.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222462/stockly-migration/public/Stockly_images/IMG_9999_Background_Removed-35923c74cb592925.png",
+      "publicId": "stockly-migration/public/Stockly_images/IMG_9999_Background_Removed-35923c74cb592925",
+      "assetId": "5654e9235eae0fd47bc051a8e436c35b"
+    },
+    {
+      "old": "/Stockly images/immaculatesardine.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222463/stockly-migration/public/Stockly_images/immaculatesardine-cb5084daa1856cd8.png",
+      "publicId": "stockly-migration/public/Stockly_images/immaculatesardine-cb5084daa1856cd8",
+      "assetId": "1858a486df3cde4b7483c712a15ffe18"
+    },
+    {
+      "old": "/Stockly images/IndomiChickenFlavor.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222464/stockly-migration/public/Stockly_images/IndomiChickenFlavor-14d7979d65019b55.png",
+      "publicId": "stockly-migration/public/Stockly_images/IndomiChickenFlavor-14d7979d65019b55",
+      "assetId": "d0bcd046d660143edfb89dcf9a19a3d5"
+    },
+    {
+      "old": "/Stockly images/IndomieChickenFlavorSuperPack.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222467/stockly-migration/public/Stockly_images/IndomieChickenFlavorSuperPack-d8ea330c8be2526a.png",
+      "publicId": "stockly-migration/public/Stockly_images/IndomieChickenFlavorSuperPack-d8ea330c8be2526a",
+      "assetId": "e73938087d2a62172f2b95987e841b71"
+    },
+    {
+      "old": "/Stockly images/IndomieOrientalFriedNoodles.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222468/stockly-migration/public/Stockly_images/IndomieOrientalFriedNoodles-812dce6109752c11.png",
+      "publicId": "stockly-migration/public/Stockly_images/IndomieOrientalFriedNoodles-812dce6109752c11",
+      "assetId": "8d6e49dce120beb00ca3046b80b77899"
+    },
+    {
+      "old": "/Stockly images/indomieOnionChicken.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222468/stockly-migration/public/Stockly_images/indomieOnionChicken-1b7c063a41ba518f.png",
+      "publicId": "stockly-migration/public/Stockly_images/indomieOnionChicken-1b7c063a41ba518f",
+      "assetId": "09cea25930f8824e589ca169b877056b"
+    },
+    {
+      "old": "/Stockly images/KelitaMilkCandy.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222474/stockly-migration/public/Stockly_images/KelitaMilkCandy-0aa644b834293e2a.png",
+      "publicId": "stockly-migration/public/Stockly_images/KelitaMilkCandy-0aa644b834293e2a",
+      "assetId": "84d438ab839c76c329348bcad9cc1125"
+    },
+    {
+      "old": "/Stockly images/KelitaOatChocolateMIlk.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222474/stockly-migration/public/Stockly_images/KelitaOatChocolateMIlk-e26ed2468420bd8d.png",
+      "publicId": "stockly-migration/public/Stockly_images/KelitaOatChocolateMIlk-e26ed2468420bd8d",
+      "assetId": "66be1c00784b4546a94ecac132bb95d8"
+    },
+    {
+      "old": "/Stockly images/kellogcocopops.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222475/stockly-migration/public/Stockly_images/kellogcocopops-7f2ff8635a2599b0.png",
+      "publicId": "stockly-migration/public/Stockly_images/kellogcocopops-7f2ff8635a2599b0",
+      "assetId": "1fb2fdf497906e2dba7df5e5e4738f87"
+    },
+    {
+      "old": "/Stockly images/kivo3-in-1GarriMixVanila.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222478/stockly-migration/public/Stockly_images/kivo3-in-1GarriMixVanila-2e05d23879697ca6.png",
+      "publicId": "stockly-migration/public/Stockly_images/kivo3-in-1GarriMixVanila-2e05d23879697ca6",
+      "assetId": "4fd0ba86334ab2620105f8b42681d0cd"
+    },
+    {
+      "old": "/Stockly images/kivogoodtimepc.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222481/stockly-migration/public/Stockly_images/kivogoodtimepc-c7ba78c811501412.png",
+      "publicId": "stockly-migration/public/Stockly_images/kivogoodtimepc-c7ba78c811501412",
+      "assetId": "eebbc32a948468cc94f6ba464d53faa9"
+    },
+    {
+      "old": "/Stockly images/kivo4-in01garrimix.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222480/stockly-migration/public/Stockly_images/kivo4-in01garrimix-dd5fdf18e072bfc3.png",
+      "publicId": "stockly-migration/public/Stockly_images/kivo4-in01garrimix-dd5fdf18e072bfc3",
+      "assetId": "d472c922e48586387f72df4d87d6553f"
+    },
+    {
+      "old": "/Stockly images/kleosardine.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222484/stockly-migration/public/Stockly_images/kleosardine-ec683fe4df57b4de.png",
+      "publicId": "stockly-migration/public/Stockly_images/kleosardine-ec683fe4df57b4de",
+      "assetId": "eb094ea7a63dc05dd1295052c41b03bd"
+    },
+    {
+      "old": "/Stockly images/kopikocoffeecandy.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222486/stockly-migration/public/Stockly_images/kopikocoffeecandy-cb4080b2c954c7a2.png",
+      "publicId": "stockly-migration/public/Stockly_images/kopikocoffeecandy-cb4080b2c954c7a2",
+      "assetId": "5e5d19fd24f38240381dc5fca8895806"
+    },
+    {
+      "old": "/Stockly images/KremelaNon-dairyCreamer.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222488/stockly-migration/public/Stockly_images/KremelaNon-dairyCreamer-7c2b14c939ff7dd1.png",
+      "publicId": "stockly-migration/public/Stockly_images/KremelaNon-dairyCreamer-7c2b14c939ff7dd1",
+      "assetId": "70b6ed7c1fb1d48e51395fa1c4d6100e"
+    },
+    {
+      "old": "/Stockly images/kremelanondairycreamer.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222490/stockly-migration/public/Stockly_images/kremelanondairycreamer-a57980b488e14ff9.png",
+      "publicId": "stockly-migration/public/Stockly_images/kremelanondairycreamer-a57980b488e14ff9",
+      "assetId": "483876a5e7e62cd74a2acae06f323bdf"
+    },
+    {
+      "old": "/Stockly images/maggiknorr100c.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222491/stockly-migration/public/Stockly_images/maggiknorr100c-a1037180d56a1e83.png",
+      "publicId": "stockly-migration/public/Stockly_images/maggiknorr100c-a1037180d56a1e83",
+      "assetId": "8be52a3b44ec89b81d664e70e9957e6d"
+    },
+    {
+      "old": "/Stockly images/maggiknorr20c.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222492/stockly-migration/public/Stockly_images/maggiknorr20c-22c057ff789c167f.png",
+      "publicId": "stockly-migration/public/Stockly_images/maggiknorr20c-22c057ff789c167f",
+      "assetId": "a037d37fe020cc8b3607cd743c43d3a5"
+    },
+    {
+      "old": "/Stockly images/maggistar100c.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222496/stockly-migration/public/Stockly_images/maggistar100c-e636190b5f6eecc1.png",
+      "publicId": "stockly-migration/public/Stockly_images/maggistar100c-e636190b5f6eecc1",
+      "assetId": "56c47cf1f50618ea7c53d669c7ff0b4a"
+    },
+    {
+      "old": "/Stockly images/maggiStar20c.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222496/stockly-migration/public/Stockly_images/maggiStar20c-7acdbfa617a5e215.png",
+      "publicId": "stockly-migration/public/Stockly_images/maggiStar20c-7acdbfa617a5e215",
+      "assetId": "9b7d3199dcb12ddd2b9b5039b94515d2"
+    },
+    {
+      "old": "/Stockly images/MamaPrideSpaghettiSlim.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222499/stockly-migration/public/Stockly_images/MamaPrideSpaghettiSlim-94d49063ab1972ed.png",
+      "publicId": "stockly-migration/public/Stockly_images/MamaPrideSpaghettiSlim-94d49063ab1972ed",
+      "assetId": "51ef6b63d0c0abc4e39dbe779f26f84e"
+    },
+    {
+      "old": "/Stockly images/milo3-in-1.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222501/stockly-migration/public/Stockly_images/milo3-in-1-46ef5af03683aced.png",
+      "publicId": "stockly-migration/public/Stockly_images/milo3-in-1-46ef5af03683aced",
+      "assetId": "0c2bf42bdfa6b9db4ddef85c237149f6"
+    },
+    {
+      "old": "/Stockly images/milopc.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222502/stockly-migration/public/Stockly_images/milopc-33d74e2e06ac8d1b.png",
+      "publicId": "stockly-migration/public/Stockly_images/milopc-33d74e2e06ac8d1b",
+      "assetId": "cad548bcc65a338b40bcdf02734e2f73"
+    },
+    {
+      "old": "/Stockly images/MiloRefill400g.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222503/stockly-migration/public/Stockly_images/MiloRefill400g-b51029afade4d87f.png",
+      "publicId": "stockly-migration/public/Stockly_images/MiloRefill400g-b51029afade4d87f",
+      "assetId": "066b63e95848a7db67840fb4850a4f27"
+    },
+    {
+      "old": "/Stockly images/munchitcreamycrunch.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222507/stockly-migration/public/Stockly_images/munchitcreamycrunch-deea18150aee0529.png",
+      "publicId": "stockly-migration/public/Stockly_images/munchitcreamycrunch-deea18150aee0529",
+      "assetId": "9f0465c5d3b0c6cc0fea3dd0a11e3389"
+    },
+    {
+      "old": "/Stockly images/munchitcheesystix.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222507/stockly-migration/public/Stockly_images/munchitcheesystix-2c0cb60c9272ef7d.png",
+      "publicId": "stockly-migration/public/Stockly_images/munchitcheesystix-2c0cb60c9272ef7d",
+      "assetId": "fda36c45e87759d01e206e0d34d64e05"
+    },
+    {
+      "old": "/Stockly images/munchitsweetsurprise.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222507/stockly-migration/public/Stockly_images/munchitsweetsurprise-650988bab3a09f45.png",
+      "publicId": "stockly-migration/public/Stockly_images/munchitsweetsurprise-650988bab3a09f45",
+      "assetId": "f4ee752eca6b4f3c4c7d240891ba8b6b"
+    },
+    {
+      "old": "/Stockly images/nascocornflake.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222511/stockly-migration/public/Stockly_images/nascocornflake-d2d3c3d7165c8ee2.png",
+      "publicId": "stockly-migration/public/Stockly_images/nascocornflake-d2d3c3d7165c8ee2",
+      "assetId": "4f7a4f7b19b997152058738d1b0f7a72"
+    },
+    {
+      "old": "/Stockly images/nascofrostedcereal.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222512/stockly-migration/public/Stockly_images/nascofrostedcereal-8ee2a28ced9c4187.png",
+      "publicId": "stockly-migration/public/Stockly_images/nascofrostedcereal-8ee2a28ced9c4187",
+      "assetId": "b9f790a200bcbbca0abf835f271469c1"
+    },
+    {
+      "old": "/Stockly images/nascokokocrunchy.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222514/stockly-migration/public/Stockly_images/nascokokocrunchy-3097dcc9ab7a4693.png",
+      "publicId": "stockly-migration/public/Stockly_images/nascokokocrunchy-3097dcc9ab7a4693",
+      "assetId": "2accc6477803602dec8594c9c1b95376"
+    },
+    {
+      "old": "/Stockly images/paragoChocolate.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222516/stockly-migration/public/Stockly_images/paragoChocolate-864ccf2318f286af.png",
+      "publicId": "stockly-migration/public/Stockly_images/paragoChocolate-864ccf2318f286af",
+      "assetId": "7550d3404adf14acf79fbad84821583a"
+    },
+    {
+      "old": "/Stockly images/paragomilk.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222519/stockly-migration/public/Stockly_images/paragomilk-b31ab4973f5a3bb2.png",
+      "publicId": "stockly-migration/public/Stockly_images/paragomilk-b31ab4973f5a3bb2",
+      "assetId": "afd17eebd05198b278921260797528da"
+    },
+    {
+      "old": "/Stockly images/paragoStrawberry.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222519/stockly-migration/public/Stockly_images/paragoStrawberry-3b9db61cb4b1df84.png",
+      "publicId": "stockly-migration/public/Stockly_images/paragoStrawberry-3b9db61cb4b1df84",
+      "assetId": "f81834a95f4ceb181adb57f81e96da59"
+    },
+    {
+      "old": "/Stockly images/peakfullcreamrefillpack350g.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222524/stockly-migration/public/Stockly_images/peakfullcreamrefillpack350g-6552c82587cd7413.png",
+      "publicId": "stockly-migration/public/Stockly_images/peakfullcreamrefillpack350g-6552c82587cd7413",
+      "assetId": "a6ab1ef891b674fd3ec1374c6778389e"
+    },
+    {
+      "old": "/Stockly images/peakmilkpc.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222524/stockly-migration/public/Stockly_images/peakmilkpc-d2c1381b7673d400.png",
+      "publicId": "stockly-migration/public/Stockly_images/peakmilkpc-d2c1381b7673d400",
+      "assetId": "9e9f054fbe5d8ab1c6a4d3063eb2a8bb"
+    },
+    {
+      "old": "/Stockly images/peakmilkfullcreamcan400g.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222524/stockly-migration/public/Stockly_images/peakmilkfullcreamcan400g-5f5a49651326a5c2.png",
+      "publicId": "stockly-migration/public/Stockly_images/peakmilkfullcreamcan400g-5f5a49651326a5c2",
+      "assetId": "64736b528f7cf33d869ce63dc2a1d05d"
+    },
+    {
+      "old": "/Stockly images/sixtussardine.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222529/stockly-migration/public/Stockly_images/sixtussardine-ed647d4f8a4b0ac0.png",
+      "publicId": "stockly-migration/public/Stockly_images/sixtussardine-ed647d4f8a4b0ac0",
+      "assetId": "e492e82e6019a05688be428a288f7b1d"
+    },
+    {
+      "old": "/Stockly images/peakmilksmallcan.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222528/stockly-migration/public/Stockly_images/peakmilksmallcan-f55c8eb8b06c58d5.png",
+      "publicId": "stockly-migration/public/Stockly_images/peakmilksmallcan-f55c8eb8b06c58d5",
+      "assetId": "f70372597be3d995b40e588a8be47fa8"
+    },
+    {
+      "old": "/Stockly images/softcaresanitarypad.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222529/stockly-migration/public/Stockly_images/softcaresanitarypad-aa4e89b4412bb884.png",
+      "publicId": "stockly-migration/public/Stockly_images/softcaresanitarypad-aa4e89b4412bb884",
+      "assetId": "4d24306e7664fb99ae99d5d958b742c0"
+    },
+    {
+      "old": "/Stockly images/softcarestarpack.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222532/stockly-migration/public/Stockly_images/softcarestarpack-8e586a3954f9f5c1.png",
+      "publicId": "stockly-migration/public/Stockly_images/softcarestarpack-8e586a3954f9f5c1",
+      "assetId": "fe10405cf1f7104c456bae176dd1c79d"
+    },
+    {
+      "old": "/Stockly images/sweetcomilkose.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222533/stockly-migration/public/Stockly_images/sweetcomilkose-1458d5cd4a102446.png",
+      "publicId": "stockly-migration/public/Stockly_images/sweetcomilkose-1458d5cd4a102446",
+      "assetId": "a58864cafc53df62c29438386d1fe00e"
+    },
+    {
+      "old": "/Stockly images/sweetcostrawberrysplash.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222534/stockly-migration/public/Stockly_images/sweetcostrawberrysplash-e6805dcb59d73be0.png",
+      "publicId": "stockly-migration/public/Stockly_images/sweetcostrawberrysplash-e6805dcb59d73be0",
+      "assetId": "2ec10f48f636f930d2f9c3c38fa2e92c"
+    },
+    {
+      "old": "/Stockly images/tayascocrun.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222537/stockly-migration/public/Stockly_images/tayascocrun-ce642d6494469ee3.png",
+      "publicId": "stockly-migration/public/Stockly_images/tayascocrun-ce642d6494469ee3",
+      "assetId": "48462e25db9c129ac50a7d8e1bc64a91"
+    },
+    {
+      "old": "/Stockly images/tayassnack.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222539/stockly-migration/public/Stockly_images/tayassnack-64fff2a2cf873295.png",
+      "publicId": "stockly-migration/public/Stockly_images/tayassnack-64fff2a2cf873295",
+      "assetId": "04e61c55d22aff31e6d23ee2fccf66d6"
+    },
+    {
+      "old": "/Stockly images/tayascash.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222538/stockly-migration/public/Stockly_images/tayascash-08c64b809d2ccea3.png",
+      "publicId": "stockly-migration/public/Stockly_images/tayascash-08c64b809d2ccea3",
+      "assetId": "d20eee1bb1db1556842a1f2f807cc6ae"
+    },
+    {
+      "old": "/Stockly images/threecrownmilkrefill320g.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222542/stockly-migration/public/Stockly_images/threecrownmilkrefill320g-b5162e8f92075b9c.png",
+      "publicId": "stockly-migration/public/Stockly_images/threecrownmilkrefill320g-b5162e8f92075b9c",
+      "assetId": "89005c93db6bafbbe70280c447e0157d"
+    },
+    {
+      "old": "/Stockly images/terrachickenflavor100c.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222542/stockly-migration/public/Stockly_images/terrachickenflavor100c-e62546d9eaf7cd4f.png",
+      "publicId": "stockly-migration/public/Stockly_images/terrachickenflavor100c-e62546d9eaf7cd4f",
+      "assetId": "7d1d4a018d0370925a5992a7bb039926"
+    },
+    {
+      "old": "/Stockly images/Terrachickenflavor20C.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222543/stockly-migration/public/Stockly_images/Terrachickenflavor20C-ecd1bab54bc78f0a.png",
+      "publicId": "stockly-migration/public/Stockly_images/Terrachickenflavor20C-ecd1bab54bc78f0a",
+      "assetId": "9df612878748fa7b02b424203ca8d696"
+    },
+    {
+      "old": "/Stockly images/threecrownpc.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222546/stockly-migration/public/Stockly_images/threecrownpc-01f7d07676fd11c5.png",
+      "publicId": "stockly-migration/public/Stockly_images/threecrownpc-01f7d07676fd11c5",
+      "assetId": "0235f3db4d7c0419ed53d3e27844fb7c"
+    },
+    {
+      "old": "/Stockly images/threecrownssmallcan.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222546/stockly-migration/public/Stockly_images/threecrownssmallcan-8b0cde8bf80c6fda.png",
+      "publicId": "stockly-migration/public/Stockly_images/threecrownssmallcan-8b0cde8bf80c6fda",
+      "assetId": "d02eb57646acb8c59eb99f0cbae3ae94"
+    },
+    {
+      "old": "/Stockly images/titussardine.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222547/stockly-migration/public/Stockly_images/titussardine-fd7e6435d3b93920.png",
+      "publicId": "stockly-migration/public/Stockly_images/titussardine-fd7e6435d3b93920",
+      "assetId": "beed33f9ebbca624ef5b45ac7889dde9"
+    },
+    {
+      "old": "/Stockly images/tomtomstronmenthol.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222550/stockly-migration/public/Stockly_images/tomtomstronmenthol-8f23152bda2cd0d9.png",
+      "publicId": "stockly-migration/public/Stockly_images/tomtomstronmenthol-8f23152bda2cd0d9",
+      "assetId": "89de28ec8bf5bb012e746b9113ab9c21"
+    },
+    {
+      "old": "/Stockly images/tomtomfreshlime.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222550/stockly-migration/public/Stockly_images/tomtomfreshlime-c9ff577d8267054a.png",
+      "publicId": "stockly-migration/public/Stockly_images/tomtomfreshlime-c9ff577d8267054a",
+      "assetId": "4d3347b7a209002ba7d6c4d662c410cc"
+    },
+    {
+      "old": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=1100&q=85",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222553/stockly-migration/remote/photo-1488459716781-31db52582fe9-8723e8f7c6b41a7c.jpg",
+      "publicId": "stockly-migration/remote/photo-1488459716781-31db52582fe9-8723e8f7c6b41a7c",
+      "assetId": "cfb5b610ebc4e8b48b5a9592771a2cab"
+    },
+    {
+      "old": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=720&q=82",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222553/stockly-migration/remote/photo-1474979266404-7eaacbcd87c5-63fcf758efd33a27.jpg",
+      "publicId": "stockly-migration/remote/photo-1474979266404-7eaacbcd87c5-63fcf758efd33a27",
+      "assetId": "6176e26ec6bfbd86ae221c9b520485f3"
+    },
+    {
+      "old": "/Stockly images/vitalcaramelToffe.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222553/stockly-migration/public/Stockly_images/vitalcaramelToffe-3dabad32a4740d1b.png",
+      "publicId": "stockly-migration/public/Stockly_images/vitalcaramelToffe-3dabad32a4740d1b",
+      "assetId": "2125b5f9986b7034986c3ed4d3f03243"
+    },
+    {
+      "old": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=720&q=82",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222555/stockly-migration/remote/photo-1488477181946-6428a0291777-bd5d251ba76c3a91.jpg",
+      "publicId": "stockly-migration/remote/photo-1488477181946-6428a0291777-bd5d251ba76c3a91",
+      "assetId": "3ede91c421d4378177dfb7123eca091a"
+    },
+    {
+      "old": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=720&q=82",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222556/stockly-migration/remote/photo-1509440159596-0249088772ff-196637ab61854e6c.jpg",
+      "publicId": "stockly-migration/remote/photo-1509440159596-0249088772ff-196637ab61854e6c",
+      "assetId": "62e8361d7855a48afe6a9028bcd89ce2"
+    },
+    {
+      "old": "https://images.unsplash.com/photo-1518569656558-1f25e69d93d7?auto=format&fit=crop&w=720&q=82",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222557/stockly-migration/remote/photo-1518569656558-1f25e69d93d7-640869efb6b2e9cb.jpg",
+      "publicId": "stockly-migration/remote/photo-1518569656558-1f25e69d93d7-640869efb6b2e9cb",
+      "assetId": "1e2bcba642b16b88c08576a75c27989e"
+    },
+    {
+      "old": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1200&q=88",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222557/stockly-migration/remote/photo-1542838132-92c53300491e-2df6078dffb335b9.jpg",
+      "publicId": "stockly-migration/remote/photo-1542838132-92c53300491e-2df6078dffb335b9",
+      "assetId": "2f14bdf795c7e0d43d5a4b472dd304f3"
+    },
+    {
+      "old": "https://images.unsplash.com/photo-1521483451569-e33803c0330c?auto=format&fit=crop&w=720&q=82",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222557/stockly-migration/remote/photo-1521483451569-e33803c0330c-ab050afabeea7a13.jpg",
+      "publicId": "stockly-migration/remote/photo-1521483451569-e33803c0330c-ab050afabeea7a13",
+      "assetId": "743dca2259246b5d00206d3429898d42"
+    },
+    {
+      "old": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=720&q=82",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222559/stockly-migration/remote/photo-1542838132-92c53300491e-31dace10767c8ab2.jpg",
+      "publicId": "stockly-migration/remote/photo-1542838132-92c53300491e-31dace10767c8ab2",
+      "assetId": "605710f011eea493eeedc089882cf50e"
+    },
+    {
+      "old": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=720&q=82",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222559/stockly-migration/remote/photo-1550583724-b2692b85b150-b9cbb0dc73e39b8d.jpg",
+      "publicId": "stockly-migration/remote/photo-1550583724-b2692b85b150-b9cbb0dc73e39b8d",
+      "assetId": "e9954a1c4ef2f2743d8e50aa926e8cd3"
+    },
+    {
+      "old": "https://images.unsplash.com/photo-1551462147-ff29053bfc14?auto=format&fit=crop&w=720&q=82",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222559/stockly-migration/remote/photo-1551462147-ff29053bfc14-4c940706412fc5aa.jpg",
+      "publicId": "stockly-migration/remote/photo-1551462147-ff29053bfc14-4c940706412fc5aa",
+      "assetId": "2bfb047d68a40196041de41c95557254"
+    },
+    {
+      "old": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=720&q=82",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222561/stockly-migration/remote/photo-1569718212165-3a8278d5f624-31c0c9f7a61f5bb2.jpg",
+      "publicId": "stockly-migration/remote/photo-1569718212165-3a8278d5f624-31c0c9f7a61f5bb2",
+      "assetId": "7b5b9ede3effdca5d375a8a188a3d9b1"
+    },
+    {
+      "old": "https://images.unsplash.com/photo-1585421514738-01798e348b17?auto=format&fit=crop&w=720&q=82",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222561/stockly-migration/remote/photo-1585421514738-01798e348b17-55b84a40938ab237.jpg",
+      "publicId": "stockly-migration/remote/photo-1585421514738-01798e348b17-55b84a40938ab237",
+      "assetId": "f49a279e61aaf31ff96fa65533055fdd"
+    },
+    {
+      "old": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=720&q=82",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222562/stockly-migration/remote/photo-1586201375761-83865001e31c-db424b9b936bb28b.jpg",
+      "publicId": "stockly-migration/remote/photo-1586201375761-83865001e31c-db424b9b936bb28b",
+      "assetId": "1d2936eee6d09b89a6530de65c4b1eaf"
+    },
+    {
+      "old": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=720&q=82",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222562/stockly-migration/remote/photo-1600271886742-f049cd451bba-d415e94b264c7750.jpg",
+      "publicId": "stockly-migration/remote/photo-1600271886742-f049cd451bba-d415e94b264c7750",
+      "assetId": "b33ae881b8cf26d12ba30105865893fb"
+    },
+    {
+      "old": "repo:app/favicon.ico",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222563/stockly-migration/app/favicon-79a2ef452f15db95.ico",
+      "publicId": "stockly-migration/app/favicon-79a2ef452f15db95",
+      "assetId": "3ea24a5a4d242f20549862f56e4dde53"
+    },
+    {
+      "old": "repo:data/Yinkaimage.jpg",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222564/stockly-migration/data/Yinkaimage-174d024988f20a17.jpg",
+      "publicId": "stockly-migration/data/Yinkaimage-174d024988f20a17",
+      "assetId": "8ff5639f306055723f4d3d8288459b1c"
+    },
+    {
+      "old": "repo:tmp/pdfs/stockly-goods-1.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222565/stockly-migration/tmp/pdfs/stockly-goods-1-d00aac0027d64093.png",
+      "publicId": "stockly-migration/tmp/pdfs/stockly-goods-1-d00aac0027d64093",
+      "assetId": "35439bd8dfa76397a1c98a27596281f6"
+    },
+    {
+      "old": "repo:data/HoseaImage.JPG",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222564/stockly-migration/data/HoseaImage-0320125b2ee79bdf.jpg",
+      "publicId": "stockly-migration/data/HoseaImage-0320125b2ee79bdf",
+      "assetId": "068de9990f12ee0740a2c5305b173c84"
+    },
+    {
+      "old": "repo:tmp/pdfs/stockly-goods-2.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222566/stockly-migration/tmp/pdfs/stockly-goods-2-44518dfbee4fd878.png",
+      "publicId": "stockly-migration/tmp/pdfs/stockly-goods-2-44518dfbee4fd878",
+      "assetId": "afb72a9673bf5a08f4e85b13d0973a6f"
+    },
+    {
+      "old": "repo:tmp/pdfs/stockly-goods-3.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222566/stockly-migration/tmp/pdfs/stockly-goods-3-dc85f3e1413340b6.png",
+      "publicId": "stockly-migration/tmp/pdfs/stockly-goods-3-dc85f3e1413340b6",
+      "assetId": "2ce981d3ebbd625f724bb9c01f5106df"
+    },
+    {
+      "old": "/stockly-icon.png",
+      "status": "verified",
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222644/stockly-migration/public/stockly-icon-ca044a1c1f0a8fbe.png",
+      "publicId": "stockly-migration/public/stockly-icon-ca044a1c1f0a8fbe",
+      "assetId": "b7f0ed23dd4077ad87ee2f8cc238e19a"
+    }
+  ],
+  "failed": [
+    {
+      "old": "https://images.unsplash.com/photo-1604719312566-8912e9c8a213?auto=format&fit=crop&w=720&q=82",
+      "status": "failed",
+      "reason": "Cloudinary HTTP 404"
+    }
+  ],
+  "unresolved": [
+    {
+      "old": "https://images.unsplash.com/photo-1604719312566-8912e9c8a213?auto=format&fit=crop&w=720&q=82",
+      "references": [
+        "data/catalog.js"
+      ],
+      "reason": "Cloudinary HTTP 404"
+    }
+  ],
+  "referenceSites": [
+    {
+      "file": "app/about/page.js",
+      "line": 1
+    },
+    {
+      "file": "app/about/page.js",
+      "line": 14
+    },
+    {
+      "file": "app/about/page.js",
+      "line": 22
+    },
+    {
+      "file": "app/about/page.js",
+      "line": 33
+    },
+    {
+      "file": "app/about/page.js",
+      "line": 36
+    },
+    {
+      "file": "app/globals.css",
+      "line": 1
+    },
+    {
+      "file": "app/globals.css",
+      "line": 7
+    },
+    {
+      "file": "app/globals.css",
+      "line": 9
+    },
+    {
+      "file": "app/globals.css",
+      "line": 12
+    },
+    {
+      "file": "app/layout.js",
+      "line": 10
+    },
+    {
+      "file": "app/marketplace.css",
+      "line": 4
+    },
+    {
+      "file": "components/CartPage.js",
+      "line": 19
+    },
+    {
+      "file": "components/MarketplaceHeader.js",
+      "line": 3
+    },
+    {
+      "file": "components/MarketplaceHeader.js",
+      "line": 15
+    },
+    {
+      "file": "components/MarketplaceHome.js",
+      "line": 5
+    },
+    {
+      "file": "components/MarketplaceHome.js",
+      "line": 33
+    },
+    {
+      "file": "components/MarketplaceHome.js",
+      "line": 35
+    },
+    {
+      "file": "components/ProductCard.js",
+      "line": 21
+    },
+    {
+      "file": "components/ProductCard.js",
+      "line": 26
+    },
+    {
+      "file": "components/StoreFrontBrowser.js",
+      "line": 21
+    },
+    {
+      "file": "components/StoresBrowser.js",
+      "line": 20
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 11
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 13
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 19
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 20
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 21
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 22
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 23
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 24
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 25
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 26
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 27
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 28
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 29
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 30
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 31
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 32
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 33
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 34
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 35
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 36
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 37
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 38
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 39
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 40
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 41
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 42
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 43
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 44
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 45
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 46
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 47
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 48
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 49
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 50
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 51
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 52
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 53
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 54
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 55
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 56
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 57
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 58
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 59
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 60
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 61
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 62
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 63
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 64
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 65
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 66
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 67
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 68
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 69
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 70
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 71
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 72
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 73
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 74
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 75
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 76
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 77
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 78
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 79
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 80
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 81
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 82
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 83
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 84
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 85
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 86
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 87
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 88
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 89
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 90
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 91
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 92
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 93
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 94
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 95
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 96
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 97
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 98
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 99
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 100
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 101
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 102
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 103
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 104
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 105
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 106
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 121
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 124
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 125
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 126
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 127
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 128
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 129
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 130
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 139
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 142
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 143
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 144
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 145
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 146
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 147
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 148
+    },
+    {
+      "file": "lib/opay.js",
+      "line": 32
+    }
+  ]
+}

@@ -7,7 +7,7 @@ import { CartProvider } from "../components/CartProvider";
 export const metadata = {
   title: "Stockly — Groceries from your market and local stores",
   description: "Shop fresh local market goods, everyday groceries, and products from Osogbo stores on Stockly.",
-  icons: { icon: "/stockly-icon.png", apple: "/stockly-icon.png" },
+  icons: { icon: "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222644/stockly-migration/public/stockly-icon-ca044a1c1f0a8fbe.png", apple: "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222644/stockly-migration/public/stockly-icon-ca044a1c1f0a8fbe.png" },
 };
 
 export default function RootLayout({ children }) {

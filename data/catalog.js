@@ -1,3 +1,5 @@
+import imageMap from "../cloudinary-images.json" with { type: "json" };
+
 // Edit this file to maintain Stockly's market and supermarket catalogue.
 // Keep checkoutPrice empty until a product has a confirmed selling price.
 export const marketCategories = [
@@ -5,9 +7,10 @@ export const marketCategories = [
 ];
 
 const blankPrice = () => ({ min: null, max: null });
-const unsplash = (id) => `https://images.unsplash.com/${id}?auto=format&fit=crop&w=720&q=82`;
+const resolveImage = (src) => imageMap[src] || src;
+const unsplash = (id) => resolveImage(`https://images.unsplash.com/${id}?auto=format&fit=crop&w=720&q=82`);
 
-const image = (file) => `/Stockly images/${file}`;
+const image = (file) => resolveImage(`/Stockly images/${file}`);
 const variant = (id, label, price, file) => ({ id, label, price, image: image(file) });
 const makeGood = (id, name, category, variants, description = "Quality goods, freshly stocked for your everyday needs.") => ({
   id, name, category, description, unit: variants[0].label, image: variants[0].image, variants,

@@ -1,0 +1,1405 @@
+{
+  "assets": [
+    {
+      "old": "/founders/hosea-okoroafor.jpg",
+      "source": "public/founders/hosea-okoroafor.jpg",
+      "references": [
+        "app/about/page.js"
+      ]
+    },
+    {
+      "old": "/founders/yinka-bamidele.jpg",
+      "source": "public/founders/yinka-bamidele.jpg",
+      "references": [
+        "app/about/page.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/alpenliebe.png",
+      "source": "public/Stockly images/alpenliebe.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/besensesnaitarypad.png",
+      "source": "public/Stockly images/besensesnaitarypad.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/besensestarpack.png",
+      "source": "public/Stockly images/besensestarpack.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/BournVitaFooddring380g.png",
+      "source": "public/Stockly images/BournVitaFooddring380g.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/cadburybournvitacan800g.png",
+      "source": "public/Stockly images/cadburybournvitacan800g.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/cadburybuttermint (2).png",
+      "source": "public/Stockly images/cadburybuttermint (2).png",
+      "references": []
+    },
+    {
+      "old": "/Stockly images/cadburybuttermint.png",
+      "source": "public/Stockly images/cadburybuttermint.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/cadburyhotchocolate3-in-1.png",
+      "source": "public/Stockly images/cadburyhotchocolate3-in-1.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/cerelacInstantcerealmilkpc.png",
+      "source": "public/Stockly images/cerelacInstantcerealmilkpc.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/checkers3-in-1milkcustard.png",
+      "source": "public/Stockly images/checkers3-in-1milkcustard.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/checkers3-in-1milkcustardpc.png",
+      "source": "public/Stockly images/checkers3-in-1milkcustardpc.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/checkerscustardpowderpc.png",
+      "source": "public/Stockly images/checkerscustardpowderpc.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/checkersCustardpowdervanilla1kg.png",
+      "source": "public/Stockly images/checkersCustardpowdervanilla1kg.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/checkersCustardpowdervanilla400g.png",
+      "source": "public/Stockly images/checkersCustardpowdervanilla400g.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/checkerscustardpowdervanillacan2kg.png",
+      "source": "public/Stockly images/checkerscustardpowdervanillacan2kg.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/checkersCustardPowdervanillacan400g.png",
+      "source": "public/Stockly images/checkersCustardPowdervanillacan400g.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/checkersmilkcustard3-in-1can400g.png",
+      "source": "public/Stockly images/checkersmilkcustard3-in-1can400g.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/checkersmillkcustard3-in-1can1.5kg.png",
+      "source": "public/Stockly images/checkersmillkcustard3-in-1can1.5kg.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/checkersmillkcustard3-in-1can1kg.png",
+      "source": "public/Stockly images/checkersmillkcustard3-in-1can1kg.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/chickenFlavor100c.png",
+      "source": "public/Stockly images/chickenFlavor100c.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/chickenflavor20c.png",
+      "source": "public/Stockly images/chickenflavor20c.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/chickenFlavor25c.png",
+      "source": "public/Stockly images/chickenFlavor25c.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/chickenFlavor80c.png",
+      "source": "public/Stockly images/chickenFlavor80c.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/cowbellchocolatepc.png",
+      "source": "public/Stockly images/cowbellchocolatepc.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/cowbellmilk.png",
+      "source": "public/Stockly images/cowbellmilk.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/cowbellmilkrefill320g.png",
+      "source": "public/Stockly images/cowbellmilkrefill320g.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/crownPremiumSpaghettiSlim.png",
+      "source": "public/Stockly images/crownPremiumSpaghettiSlim.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/DangotePastaSpaghettiSlim.png",
+      "source": "public/Stockly images/DangotePastaSpaghettiSlim.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/danochocolate.png",
+      "source": "public/Stockly images/danochocolate.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/danoCoolcowMikrefill320g.png",
+      "source": "public/Stockly images/danoCoolcowMikrefill320g.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/danocoolcowmilk.png",
+      "source": "public/Stockly images/danocoolcowmilk.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/demannasardine.png",
+      "source": "public/Stockly images/demannasardine.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/Geisha.png",
+      "source": "public/Stockly images/Geisha.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/GinoDriedThyme.png",
+      "source": "public/Stockly images/GinoDriedThyme.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/ginomax25c.png",
+      "source": "public/Stockly images/ginomax25c.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/GinoRedHotPepperPowder.png",
+      "source": "public/Stockly images/GinoRedHotPepperPowder.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/goldenmourn3-in-145g.png",
+      "source": "public/Stockly images/goldenmourn3-in-145g.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/goldenMourn300g.png",
+      "source": "public/Stockly images/goldenMourn300g.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/goldenMourn650g.png",
+      "source": "public/Stockly images/goldenMourn650g.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/goldenMourn900g.png",
+      "source": "public/Stockly images/goldenMourn900g.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/goldenmournreload.png",
+      "source": "public/Stockly images/goldenmournreload.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/GoldenPennyInstantNoodlesChickenFlavor.png",
+      "source": "public/Stockly images/GoldenPennyInstantNoodlesChickenFlavor.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/goldenpennymacaroni200g.png",
+      "source": "public/Stockly images/goldenpennymacaroni200g.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/goldenpennymacaroni500g.png",
+      "source": "public/Stockly images/goldenpennymacaroni500g.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/GoldenPennyPastaSpaghetti.png",
+      "source": "public/Stockly images/GoldenPennyPastaSpaghetti.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/GoodEarthAtarodo.png",
+      "source": "public/Stockly images/GoodEarthAtarodo.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/goodEarthHotPeppePowder.png",
+      "source": "public/Stockly images/goodEarthHotPeppePowder.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/holladiamilk50g.png",
+      "source": "public/Stockly images/holladiamilk50g.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/honeywellspaghettislim.png",
+      "source": "public/Stockly images/honeywellspaghettislim.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/IMG_0025.heic",
+      "source": "public/Stockly images/IMG_0025.heic",
+      "references": []
+    },
+    {
+      "old": "/Stockly images/IMG_0028 Background Removed.png",
+      "source": "public/Stockly images/IMG_0028 Background Removed.png",
+      "references": []
+    },
+    {
+      "old": "/Stockly images/IMG_0075 Background Removed.png",
+      "source": "public/Stockly images/IMG_0075 Background Removed.png",
+      "references": []
+    },
+    {
+      "old": "/Stockly images/IMG_9999 Background Removed.png",
+      "source": "public/Stockly images/IMG_9999 Background Removed.png",
+      "references": []
+    },
+    {
+      "old": "/Stockly images/immaculatesardine.png",
+      "source": "public/Stockly images/immaculatesardine.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/IndomiChickenFlavor.png",
+      "source": "public/Stockly images/IndomiChickenFlavor.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/IndomieChickenFlavorSuperPack.png",
+      "source": "public/Stockly images/IndomieChickenFlavorSuperPack.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/indomieOnionChicken.png",
+      "source": "public/Stockly images/indomieOnionChicken.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/IndomieOrientalFriedNoodles.png",
+      "source": "public/Stockly images/IndomieOrientalFriedNoodles.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/KelitaMilkCandy.png",
+      "source": "public/Stockly images/KelitaMilkCandy.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/KelitaOatChocolateMIlk.png",
+      "source": "public/Stockly images/KelitaOatChocolateMIlk.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/kellogcocopops.png",
+      "source": "public/Stockly images/kellogcocopops.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/kivo3-in-1GarriMixVanila.png",
+      "source": "public/Stockly images/kivo3-in-1GarriMixVanila.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/kivo4-in01garrimix.png",
+      "source": "public/Stockly images/kivo4-in01garrimix.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/kivogoodtimepc.png",
+      "source": "public/Stockly images/kivogoodtimepc.png",
+      "references": []
+    },
+    {
+      "old": "/Stockly images/kleosardine.png",
+      "source": "public/Stockly images/kleosardine.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/kopikocoffeecandy.png",
+      "source": "public/Stockly images/kopikocoffeecandy.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/KremelaNon-dairyCreamer.png",
+      "source": "public/Stockly images/KremelaNon-dairyCreamer.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/kremelanondairycreamer.png",
+      "source": "public/Stockly images/kremelanondairycreamer.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/maggiknorr100c.png",
+      "source": "public/Stockly images/maggiknorr100c.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/maggiknorr20c.png",
+      "source": "public/Stockly images/maggiknorr20c.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/maggistar100c.png",
+      "source": "public/Stockly images/maggistar100c.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/maggiStar20c.png",
+      "source": "public/Stockly images/maggiStar20c.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/MamaPrideSpaghettiSlim.png",
+      "source": "public/Stockly images/MamaPrideSpaghettiSlim.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/milo3-in-1.png",
+      "source": "public/Stockly images/milo3-in-1.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/milopc.png",
+      "source": "public/Stockly images/milopc.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/MiloRefill400g.png",
+      "source": "public/Stockly images/MiloRefill400g.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/munchitcheesystix.png",
+      "source": "public/Stockly images/munchitcheesystix.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/munchitcreamycrunch.png",
+      "source": "public/Stockly images/munchitcreamycrunch.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/munchitsweetsurprise.png",
+      "source": "public/Stockly images/munchitsweetsurprise.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/nascocornflake.png",
+      "source": "public/Stockly images/nascocornflake.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/nascofrostedcereal.png",
+      "source": "public/Stockly images/nascofrostedcereal.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/nascokokocrunchy.png",
+      "source": "public/Stockly images/nascokokocrunchy.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/paragoChocolate.png",
+      "source": "public/Stockly images/paragoChocolate.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/paragomilk.png",
+      "source": "public/Stockly images/paragomilk.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/paragoStrawberry.png",
+      "source": "public/Stockly images/paragoStrawberry.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/peakfullcreamrefillpack350g.png",
+      "source": "public/Stockly images/peakfullcreamrefillpack350g.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/peakmilkfullcreamcan400g.png",
+      "source": "public/Stockly images/peakmilkfullcreamcan400g.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/peakmilkpc.png",
+      "source": "public/Stockly images/peakmilkpc.png",
+      "references": []
+    },
+    {
+      "old": "/Stockly images/peakmilksmallcan.png",
+      "source": "public/Stockly images/peakmilksmallcan.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/sixtussardine.png",
+      "source": "public/Stockly images/sixtussardine.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/softcaresanitarypad.png",
+      "source": "public/Stockly images/softcaresanitarypad.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/softcarestarpack.png",
+      "source": "public/Stockly images/softcarestarpack.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/sweetcomilkose.png",
+      "source": "public/Stockly images/sweetcomilkose.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/sweetcostrawberrysplash.png",
+      "source": "public/Stockly images/sweetcostrawberrysplash.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/tayascash.png",
+      "source": "public/Stockly images/tayascash.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/tayascocrun.png",
+      "source": "public/Stockly images/tayascocrun.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/tayassnack.png",
+      "source": "public/Stockly images/tayassnack.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/terrachickenflavor100c.png",
+      "source": "public/Stockly images/terrachickenflavor100c.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/Terrachickenflavor20C.png",
+      "source": "public/Stockly images/Terrachickenflavor20C.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/threecrownmilkrefill320g.png",
+      "source": "public/Stockly images/threecrownmilkrefill320g.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/threecrownpc.png",
+      "source": "public/Stockly images/threecrownpc.png",
+      "references": []
+    },
+    {
+      "old": "/Stockly images/threecrownssmallcan.png",
+      "source": "public/Stockly images/threecrownssmallcan.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/titussardine.png",
+      "source": "public/Stockly images/titussardine.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/tomtomfreshlime.png",
+      "source": "public/Stockly images/tomtomfreshlime.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/tomtomstronmenthol.png",
+      "source": "public/Stockly images/tomtomstronmenthol.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "/Stockly images/vitalcaramelToffe.png",
+      "source": "public/Stockly images/vitalcaramelToffe.png",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=720&q=82",
+      "source": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=720&q=82",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=1100&q=85",
+      "source": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=1100&q=85",
+      "references": [
+        "app/globals.css"
+      ]
+    },
+    {
+      "old": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=720&q=82",
+      "source": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=720&q=82",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=720&q=82",
+      "source": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=720&q=82",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "https://images.unsplash.com/photo-1518569656558-1f25e69d93d7?auto=format&fit=crop&w=720&q=82",
+      "source": "https://images.unsplash.com/photo-1518569656558-1f25e69d93d7?auto=format&fit=crop&w=720&q=82",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "https://images.unsplash.com/photo-1521483451569-e33803c0330c?auto=format&fit=crop&w=720&q=82",
+      "source": "https://images.unsplash.com/photo-1521483451569-e33803c0330c?auto=format&fit=crop&w=720&q=82",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1200&q=88",
+      "source": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1200&q=88",
+      "references": [
+        "app/globals.css",
+        "app/marketplace.css"
+      ]
+    },
+    {
+      "old": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=720&q=82",
+      "source": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=720&q=82",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=720&q=82",
+      "source": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=720&q=82",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "https://images.unsplash.com/photo-1551462147-ff29053bfc14?auto=format&fit=crop&w=720&q=82",
+      "source": "https://images.unsplash.com/photo-1551462147-ff29053bfc14?auto=format&fit=crop&w=720&q=82",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=720&q=82",
+      "source": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=720&q=82",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "https://images.unsplash.com/photo-1585421514738-01798e348b17?auto=format&fit=crop&w=720&q=82",
+      "source": "https://images.unsplash.com/photo-1585421514738-01798e348b17?auto=format&fit=crop&w=720&q=82",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=720&q=82",
+      "source": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=720&q=82",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=720&q=82",
+      "source": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=720&q=82",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "https://images.unsplash.com/photo-1604719312566-8912e9c8a213?auto=format&fit=crop&w=720&q=82",
+      "source": "https://images.unsplash.com/photo-1604719312566-8912e9c8a213?auto=format&fit=crop&w=720&q=82",
+      "references": [
+        "data/catalog.js"
+      ]
+    },
+    {
+      "old": "repo:app/favicon.ico",
+      "source": "app/favicon.ico",
+      "references": []
+    },
+    {
+      "old": "repo:data/HoseaImage.JPG",
+      "source": "data/HoseaImage.JPG",
+      "references": []
+    },
+    {
+      "old": "repo:data/Yinkaimage.jpg",
+      "source": "data/Yinkaimage.jpg",
+      "references": []
+    },
+    {
+      "old": "repo:tmp/pdfs/stockly-goods-1.png",
+      "source": "tmp/pdfs/stockly-goods-1.png",
+      "references": []
+    },
+    {
+      "old": "repo:tmp/pdfs/stockly-goods-2.png",
+      "source": "tmp/pdfs/stockly-goods-2.png",
+      "references": []
+    },
+    {
+      "old": "repo:tmp/pdfs/stockly-goods-3.png",
+      "source": "tmp/pdfs/stockly-goods-3.png",
+      "references": []
+    },
+    {
+      "old": "/stockly-icon.png",
+      "source": "public/stockly-icon.png",
+      "references": [
+        "app/about/page.js",
+        "app/layout.js",
+        "components/MarketplaceHeader.js",
+        "components/MarketplaceHome.js"
+      ]
+    }
+  ],
+  "unresolved": [],
+  "referenceSites": [
+    {
+      "file": "app/about/page.js",
+      "line": 1
+    },
+    {
+      "file": "app/about/page.js",
+      "line": 14
+    },
+    {
+      "file": "app/about/page.js",
+      "line": 22
+    },
+    {
+      "file": "app/about/page.js",
+      "line": 33
+    },
+    {
+      "file": "app/about/page.js",
+      "line": 36
+    },
+    {
+      "file": "app/globals.css",
+      "line": 1
+    },
+    {
+      "file": "app/globals.css",
+      "line": 7
+    },
+    {
+      "file": "app/globals.css",
+      "line": 9
+    },
+    {
+      "file": "app/globals.css",
+      "line": 12
+    },
+    {
+      "file": "app/layout.js",
+      "line": 10
+    },
+    {
+      "file": "app/marketplace.css",
+      "line": 4
+    },
+    {
+      "file": "components/CartPage.js",
+      "line": 19
+    },
+    {
+      "file": "components/MarketplaceHeader.js",
+      "line": 3
+    },
+    {
+      "file": "components/MarketplaceHeader.js",
+      "line": 15
+    },
+    {
+      "file": "components/MarketplaceHome.js",
+      "line": 5
+    },
+    {
+      "file": "components/MarketplaceHome.js",
+      "line": 33
+    },
+    {
+      "file": "components/MarketplaceHome.js",
+      "line": 35
+    },
+    {
+      "file": "components/ProductCard.js",
+      "line": 21
+    },
+    {
+      "file": "components/ProductCard.js",
+      "line": 26
+    },
+    {
+      "file": "components/StoreFrontBrowser.js",
+      "line": 21
+    },
+    {
+      "file": "components/StoresBrowser.js",
+      "line": 20
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 11
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 13
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 19
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 20
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 21
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 22
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 23
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 24
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 25
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 26
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 27
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 28
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 29
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 30
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 31
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 32
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 33
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 34
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 35
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 36
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 37
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 38
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 39
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 40
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 41
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 42
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 43
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 44
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 45
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 46
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 47
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 48
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 49
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 50
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 51
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 52
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 53
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 54
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 55
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 56
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 57
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 58
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 59
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 60
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 61
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 62
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 63
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 64
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 65
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 66
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 67
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 68
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 69
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 70
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 71
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 72
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 73
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 74
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 75
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 76
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 77
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 78
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 79
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 80
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 81
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 82
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 83
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 84
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 85
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 86
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 87
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 88
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 89
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 90
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 91
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 92
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 93
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 94
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 95
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 96
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 97
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 98
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 99
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 100
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 101
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 102
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 103
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 104
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 105
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 106
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 121
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 124
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 125
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 126
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 127
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 128
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 129
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 130
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 139
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 142
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 143
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 144
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 145
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 146
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 147
+    },
+    {
+      "file": "data/catalog.js",
+      "line": 148
+    },
+    {
+      "file": "lib/opay.js",
+      "line": 32
+    }
+  ]
+}

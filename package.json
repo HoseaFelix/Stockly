@@ -7,9 +7,13 @@
     "build": "next build --webpack",
     "start": "next start",
     "lint": "eslint",
-    "rider:enable": "node --env-file=.env.local scripts/set-rider-role.mjs"
+    "rider:enable": "node --env-file=.env.local scripts/set-rider-role.mjs",
+    "images:inventory": "node scripts/cloudinary-inventory.mjs",
+    "images:upload": "node --env-file-if-exists=.env --env-file-if-exists=.env.local scripts/cloudinary-migrate.mjs",
+    "images:apply": "node scripts/cloudinary-apply.mjs"
   },
   "dependencies": {
+    "cloudinary": "^2.12.1",
     "firebase": "^13.4.0",
     "firebase-admin": "^14.5.0",
     "leaflet": "^1.9.4",
