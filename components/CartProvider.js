@@ -18,18 +18,19 @@ export function CartProvider({ children }) {
     if (ready) window.localStorage.setItem(STORAGE_KEY, JSON.stringify(items));
   }, [items, ready]);
 
-  const add = useCallback((id) => setItems((previous) => {
-    const found = previous.find((item) => item.id === id);
-    return found ? previous.map((item) => item.id === id ? { ...item, quantity: item.quantity + 1 } : item) : [...previous, { id, quantity: 1 }];
+  const lineMatches = (item, id, variantId) => item.id === id && (item.variantId || null) === (variantId || null);
+  const addToCart = useCallback((id, variantId = null) => setItems((previous) => {
+    const found = previous.find((item) => lineMatches(item, id, variantId));
+    return found ? previous.map((item) => lineMatches(item, id, variantId) ? { ...item, quantity: item.quantity + 1 } : item) : [...previous, { id, variantId, quantity: 1 }];
   }), []);
-  const setQuantity = useCallback((id, quantity) => setItems((previous) => quantity <= 0 ? previous.filter((item) => item.id !== id) : previous.map((item) => item.id === id ? { ...item, quantity } : item)), []);
-  const remove = useCallback((id) => setItems((previous) => previous.filter((item) => item.id !== id)), []);
+  const setQuantity = useCallback((id, quantity, variantId = null) => setItems((previous) => quantity <= 0 ? previous.filter((item) => !lineMatches(item, id, variantId)) : previous.map((item) => lineMatches(item, id, variantId) ? { ...item, quantity } : item)), []);
+  const remove = useCallback((id, variantId = null) => setItems((previous) => previous.filter((item) => !lineMatches(item, id, variantId))), []);
   const clear = useCallback(() => setItems([]), []);
   const value = useMemo(() => ({
     items,
     count: items.reduce((sum, item) => sum + item.quantity, 0),
-    add, setQuantity, remove, clear,
-  }), [items, add, setQuantity, remove, clear]);
+    add: addToCart, setQuantity, remove, clear,
+  }), [items, addToCart, setQuantity, remove, clear]);
 
   return <CartContext.Provider value={value}>{children}</CartContext.Provider>;
 }

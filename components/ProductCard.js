@@ -1,7 +1,9 @@
 "use client";
 
-import { Plus, ShoppingBasket } from "lucide-react";
+import { useState } from "react";
+import { Minus, Plus, ShoppingBasket } from "lucide-react";
 import { useCart } from "./CartProvider";
+import { getGoodVariant } from "../data/catalog";
 
 export function formatRange(range) {
   if (!range || (range.min == null && range.max == null)) return "";
@@ -12,11 +14,19 @@ export function formatRange(range) {
 
 export default function ProductCard({ product, compact = false }) {
   const { add } = useCart();
-  const price = formatRange(product.priceRange);
+  const [selectedVariantId, setSelectedVariantId] = useState(product.variants?.[0]?.id);
+  const [quantity, setQuantity] = useState(1);
+  const selectedVariant = getGoodVariant(product, selectedVariantId);
+  const price = selectedVariant ? `₦${selectedVariant.price.toLocaleString("en-NG")}` : formatRange(product.priceRange);
+  const displayImage = selectedVariant?.image || product.image;
+  const addSelectedQuantity = () => {
+    for (let quantityIndex = 0; quantityIndex < quantity; quantityIndex += 1) add(product.id, selectedVariant?.id);
+  };
   return <article className={`product-card${compact ? " product-card-compact" : ""}`}>
-    <div className="product-photo" role="img" aria-label={product.name} style={{ backgroundImage: `url("${product.image}")` }}/>
-    <div className="product-info"><span className="product-category">{product.category}</span><h3>{product.name}</h3><p>{product.unit}</p>
-      <div className="product-buy-row"><span className="product-price" aria-label={price ? `Price range ${price}` : "Price to be added"}>{price || <span className="price-pending">Price to be added</span>}</span><button type="button" className="add-product" onClick={() => add(product.id)} aria-label={`Add ${product.name} to basket`}><Plus size={18}/></button></div>
+    <div className="product-photo" role="img" aria-label={product.name} style={{ backgroundImage: `url("${displayImage}")` }}/>
+    <div className="product-info"><span className="product-category">{product.category}</span><h3>{product.name}</h3><p>{selectedVariant?.label || product.unit}</p>
+      {product.variants?.length > 1 && <div className="product-variants" aria-label={`Choose a size or pack for ${product.name}`}>{product.variants.map((item) => <button type="button" className={item.id === selectedVariant?.id ? "active" : ""} key={item.id} onClick={() => setSelectedVariantId(item.id)}>{item.label}</button>)}</div>}
+      <div className="product-buy-row"><span className="product-price" aria-label={price ? `Price ${price} each` : "Price to be added"}>{price || <span className="price-pending">Price to be added</span>}</span><div className="product-action-group"><div className="product-quantity" aria-label={`Quantity for ${product.name}`}><button type="button" onClick={() => setQuantity((current) => Math.max(1, current - 1))} aria-label={`Decrease ${product.name} quantity`}><Minus size={13}/></button><span>{quantity}</span><button type="button" onClick={() => setQuantity((current) => Math.min(99, current + 1))} aria-label={`Increase ${product.name} quantity`}><Plus size={13}/></button></div><button type="button" className="add-product" onClick={addSelectedQuantity} aria-label={`Add ${quantity} ${product.name}${selectedVariant ? `, ${selectedVariant.label}` : ""} to basket`}><Plus size={18}/></button></div></div>
       <div className="product-source">{product.source === "store" ? product.storeName : product.storeName || "Local market"}</div>
     </div>
   </article>;

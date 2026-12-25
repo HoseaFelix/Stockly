@@ -1,5 +1,5 @@
 import { FieldValue } from "firebase-admin/firestore";
-import { findGood, deliveryFee } from "../../../data/catalog";
+import { findGood, getGoodVariant, deliveryFee } from "../../../data/catalog";
 import { getAdminFirestore } from "../../../lib/firebase-admin";
 import { authenticateRequest } from "../../../lib/server-auth";
 import { createOpayCashier, opayConfigured } from "../../../lib/opay";
@@ -30,8 +30,9 @@ export async function POST(request) {
     const good = findGood(String(item.id || ""));
     const quantity = Number(item.quantity);
     if (!good || !Number.isInteger(quantity) || quantity < 1 || quantity > 99) return json({ error: "One or more basket items are invalid. Refresh the basket and try again." }, 400);
-    if (!Number.isFinite(good.checkoutPrice) || good.checkoutPrice <= 0) return json({ error: `A checkout price is missing for ${good.name}.` }, 409);
-    orderItems.push({ id: good.id, name: good.name, category: good.category, unit: good.unit, source: good.source, storeId: good.storeId || null, storeName: good.storeName, quantity, unitPrice: good.checkoutPrice });
+    const selectedVariant = getGoodVariant(good, item.variantId);
+    if (!Number.isFinite(selectedVariant?.price) || selectedVariant.price <= 0) return json({ error: `A checkout price is missing for ${good.name}.` }, 409);
+    orderItems.push({ id: good.id, variantId: selectedVariant.id, name: good.name, category: good.category, unit: selectedVariant.label, source: good.source, storeId: good.storeId || null, storeName: good.storeName, quantity, unitPrice: selectedVariant.price });
   }
   const subtotal = orderItems.reduce((sum, item) => sum + item.unitPrice * item.quantity, 0);
   const total = subtotal + deliveryFee;
