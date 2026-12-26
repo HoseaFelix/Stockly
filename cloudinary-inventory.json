@@ -8,8 +8,8 @@
       ]
     },
     {
-      "old": "/founders/yinka-bamidele.jpg",
-      "source": "public/founders/yinka-bamidele.jpg",
+      "old": "/founders/yinkaimage.JPG",
+      "source": "public/founders/yinkaimage.JPG",
       "references": [
         "app/about/page.js"
       ]
@@ -22,8 +22,8 @@
       ]
     },
     {
-      "old": "/Stockly images/besensesnaitarypad.png",
-      "source": "public/Stockly images/besensesnaitarypad.png",
+      "old": "/Stockly images/besensesanitarypad.PNG",
+      "source": "public/Stockly images/besensesanitarypad.PNG",
       "references": [
         "data/catalog.js"
       ]

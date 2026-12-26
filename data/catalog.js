@@ -106,7 +106,7 @@ export const marketGoods = [
   makeGood("demanna-sardine", "De'manna sardine", "Processed food", [variant("pc", "1 pc", 900, "demannasardine.png"), variant("carton", "carton", 44500, "demannasardine.png")]),
   makeGood("kleo-sardine", "Kleo sardine", "Processed food", [variant("pc", "1 pc", 900, "kleosardine.png"), variant("carton", "carton", 44500, "kleosardine.png")]),
   makeGood("softcare-pad", "Soft care sanitary pad", "Sanitary", [variant("pc", "1 pc", 300, "softcaresanitarypad.png"), variant("row", "row (10 pc)", 1700, "softcaresanitarypad.png"), variant("star-pack", "star pack (30 pc)", 1700, "softcarestarpack.png")]),
-  makeGood("besense-pad", "Besense sanitary pad", "Sanitary", [variant("pc", "1 pc", 300, "besensesnaitarypad.png"), variant("row", "row (10 pc)", 1700, "besensesnaitarypad.png"), variant("star-pack", "star pack (30 pc)", 1700, "besensestarpack.png")]),
+  makeGood("besense-pad", "Besense sanitary pad", "Sanitary", [variant("pc", "1 pc", 300, "besensesanitarypad.PNG"), variant("row", "row (10 pc)", 1700, "besensesanitarypad.PNG"), variant("star-pack", "star pack (30 pc)", 1700, "besensestarpack.png")]),
 ];
 
 export function getGoodVariant(good, variantId) {

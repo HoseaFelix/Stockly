@@ -1,8 +1,6 @@
 {
-  "/founders/yinka-bamidele.jpg": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222344/stockly-migration/public/founders/yinka-bamidele-ed68bb664d4f18ee.jpg",
   "/founders/hosea-okoroafor.jpg": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222346/stockly-migration/public/founders/hosea-okoroafor-2982cdb2a781711f.jpg",
   "/Stockly images/alpenliebe.png": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222346/stockly-migration/public/Stockly_images/alpenliebe-00212bb207d30a18.png",
-  "/Stockly images/besensesnaitarypad.png": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222349/stockly-migration/public/Stockly_images/besensesnaitarypad-85a27e70777faa38.png",
   "/Stockly images/BournVitaFooddring380g.png": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222351/stockly-migration/public/Stockly_images/BournVitaFooddring380g-5efbeebc1beece0d.png",
   "/Stockly images/besensestarpack.png": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222354/stockly-migration/public/Stockly_images/besensestarpack-eb440ddf2fcb7b9a.png",
   "/Stockly images/cadburybournvitacan800g.png": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222353/stockly-migration/public/Stockly_images/cadburybournvitacan800g-dd0b2f2c42d6d956.png",
@@ -91,7 +89,6 @@
   "/Stockly images/peakmilkfullcreamcan400g.png": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222524/stockly-migration/public/Stockly_images/peakmilkfullcreamcan400g-5f5a49651326a5c2.png",
   "/Stockly images/sixtussardine.png": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222529/stockly-migration/public/Stockly_images/sixtussardine-ed647d4f8a4b0ac0.png",
   "/Stockly images/peakmilksmallcan.png": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222528/stockly-migration/public/Stockly_images/peakmilksmallcan-f55c8eb8b06c58d5.png",
-  "/Stockly images/softcaresanitarypad.png": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222529/stockly-migration/public/Stockly_images/softcaresanitarypad-aa4e89b4412bb884.png",
   "/Stockly images/softcarestarpack.png": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222532/stockly-migration/public/Stockly_images/softcarestarpack-8e586a3954f9f5c1.png",
   "/Stockly images/sweetcomilkose.png": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222533/stockly-migration/public/Stockly_images/sweetcomilkose-1458d5cd4a102446.png",
   "/Stockly images/sweetcostrawberrysplash.png": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222534/stockly-migration/public/Stockly_images/sweetcostrawberrysplash-e6805dcb59d73be0.png",
@@ -127,5 +124,8 @@
   "repo:data/HoseaImage.JPG": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222564/stockly-migration/data/HoseaImage-0320125b2ee79bdf.jpg",
   "repo:tmp/pdfs/stockly-goods-2.png": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222566/stockly-migration/tmp/pdfs/stockly-goods-2-44518dfbee4fd878.png",
   "repo:tmp/pdfs/stockly-goods-3.png": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222566/stockly-migration/tmp/pdfs/stockly-goods-3-dc85f3e1413340b6.png",
-  "/stockly-icon.png": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222644/stockly-migration/public/stockly-icon-ca044a1c1f0a8fbe.png"
+  "/stockly-icon.png": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222644/stockly-migration/public/stockly-icon-ca044a1c1f0a8fbe.png",
+  "/Stockly images/besensesanitarypad.PNG": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798271366/stockly-migration/public/Stockly_images/besensesanitarypad-d4e28b134d717ab0.png",
+  "/Stockly images/softcaresanitarypad.png": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798271370/stockly-migration/public/Stockly_images/softcaresanitarypad-e01fd1ee90edd601.png",
+  "/founders/yinkaimage.JPG": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798271374/stockly-migration/public/founders/yinkaimage-e3eeb921f4e0fc96.jpg"
 }

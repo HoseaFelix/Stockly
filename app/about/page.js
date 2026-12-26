@@ -11,7 +11,7 @@ const founders = [
   {
     name: "Bamidele Olayinka Oluwasegun",
     role: "Co-founder · Creative & Operations",
-    image: "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222344/stockly-migration/public/founders/yinka-bamidele-ed68bb664d4f18ee.jpg",
+    image: "https://res.cloudinary.com/qvcdjpry/image/upload/v1798271374/stockly-migration/public/founders/yinkaimage-e3eeb921f4e0fc96.jpg",
     intro: "Yinka brings the human side of Stockly to life, connecting product decisions to good design and the needs of the people we serve.",
     background: "A Computer Science graduate with experience in graphic design, computer operations, customer support, and practical problem-solving across everyday business workflows.",
     strengths: ["Visual design", "Customer experience", "Operations", "Team collaboration"],

@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-25T18:20:45.192Z",
+  "generatedAt": "2026-12-26T07:50:01.887Z",
   "successful": [
     {
-      "old": "/founders/yinka-bamidele.jpg",
+      "old": "/founders/yinkaimage.JPG",
       "status": "verified",
-      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222344/stockly-migration/public/founders/yinka-bamidele-ed68bb664d4f18ee.jpg",
-      "publicId": "stockly-migration/public/founders/yinka-bamidele-ed68bb664d4f18ee",
-      "assetId": "2d4328da9607233d1e52c321bc16658a"
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798271374/stockly-migration/public/founders/yinkaimage-e3eeb921f4e0fc96.jpg",
+      "publicId": "stockly-migration/public/founders/yinkaimage-e3eeb921f4e0fc96",
+      "assetId": "41e233f1ee69a445d6968e3d42efcbfe"
     },
     {
       "old": "/founders/hosea-okoroafor.jpg",
@@ -23,11 +23,11 @@
       "assetId": "533d4ca0f6172a2863dca0fa4265e523"
     },
     {
-      "old": "/Stockly images/besensesnaitarypad.png",
+      "old": "/Stockly images/besensesanitarypad.PNG",
       "status": "verified",
-      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222349/stockly-migration/public/Stockly_images/besensesnaitarypad-85a27e70777faa38.png",
-      "publicId": "stockly-migration/public/Stockly_images/besensesnaitarypad-85a27e70777faa38",
-      "assetId": "733052aa61c0a454b30c0009f9c93833"
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798271366/stockly-migration/public/Stockly_images/besensesanitarypad-d4e28b134d717ab0.png",
+      "publicId": "stockly-migration/public/Stockly_images/besensesanitarypad-d4e28b134d717ab0",
+      "assetId": "4e17e9f67c60b68b766f66fabdca6fa6"
     },
     {
       "old": "/Stockly images/BournVitaFooddring380g.png",
@@ -648,9 +648,9 @@
     {
       "old": "/Stockly images/softcaresanitarypad.png",
       "status": "verified",
-      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798222529/stockly-migration/public/Stockly_images/softcaresanitarypad-aa4e89b4412bb884.png",
-      "publicId": "stockly-migration/public/Stockly_images/softcaresanitarypad-aa4e89b4412bb884",
-      "assetId": "4d24306e7664fb99ae99d5d958b742c0"
+      "url": "https://res.cloudinary.com/qvcdjpry/image/upload/v1798271370/stockly-migration/public/Stockly_images/softcaresanitarypad-e01fd1ee90edd601.png",
+      "publicId": "stockly-migration/public/Stockly_images/softcaresanitarypad-e01fd1ee90edd601",
+      "assetId": "42c9e81717c1992f4d65b85161ee0791"
     },
     {
       "old": "/Stockly images/softcarestarpack.png",
