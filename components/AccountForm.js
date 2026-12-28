@@ -71,7 +71,7 @@ export default function AccountForm() {
           setProfileMessage("Google has been linked to this account. You can now use either sign-in method.");
         }
       }
-    } catch (cause) { setError(cause.code === "auth/email-already-in-use" ? "That email already has an account. Sign in instead." : cause.code === "auth/invalid-credential" ? "Email or password is incorrect." : cause.message || "We couldn’t complete that request."); }
+    } catch (cause) { setError(String(cause.message || "").includes("string did not match") ? "Firebase authentication is misconfigured in this deployment. Check the NEXT_PUBLIC_FIREBASE_* environment variables." : cause.code === "auth/email-already-in-use" ? "That email already has an account. Sign in instead." : cause.code === "auth/invalid-credential" ? "Email or password is incorrect." : cause.message || "We couldn’t complete that request."); }
     finally { setBusy(false); }
   };
 
@@ -97,7 +97,7 @@ export default function AccountForm() {
         setMode("signin");
         setEmail(cause.customData?.email || email);
         setError("This email already has an account. Sign in with your email and password below to link this provider.");
-      } else setError(messages[cause.code] || cause.message || "We couldn’t complete social sign-in.");
+      } else setError(String(cause.message || "").includes("string did not match") ? "Firebase authentication is misconfigured in this deployment. Check the NEXT_PUBLIC_FIREBASE_* environment variables." : messages[cause.code] || cause.message || "We couldn’t complete social sign-in.");
     } finally { setBusy(false); }
   };
 
