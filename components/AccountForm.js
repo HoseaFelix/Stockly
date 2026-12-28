@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
-import { createUserWithEmailAndPassword, GoogleAuthProvider, OAuthProvider, signInWithEmailAndPassword, signInWithPopup, signOut, updateProfile } from "firebase/auth";
+import { createUserWithEmailAndPassword, GoogleAuthProvider, linkWithCredential, OAuthProvider, sendPasswordResetEmail, signInWithEmailAndPassword, signInWithPopup, signOut, updateProfile } from "firebase/auth";
 import { collection, doc, onSnapshot, query, where } from "firebase/firestore";
 import { ArrowRight, LoaderCircle, LockKeyhole, Mail, UserRound } from "lucide-react";
 import { clientAuth, clientDb, firebaseConfigured } from "../lib/firebase-client";
@@ -26,6 +26,8 @@ export default function AccountForm() {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const [profileMessage, setProfileMessage] = useState("");
+  const [resetMessage, setResetMessage] = useState("");
+  const [pendingProviderCredential, setPendingProviderCredential] = useState(null);
   const [orders, setOrders] = useState([]);
 
   useEffect(() => {
@@ -61,7 +63,14 @@ export default function AccountForm() {
         const response = await fetch("/api/profile", { method: "POST", headers: { "Content-Type": "application/json", Authorization: `Bearer ${await credential.user.getIdToken()}` }, body: JSON.stringify({ name, whatsappNumber, address }) });
         const body = await response.json();
         if (!response.ok) throw new Error(body.error || "Your account was created, but we couldn’t save your WhatsApp number. Please save it from your account page.");
-      } else await signInWithEmailAndPassword(clientAuth, email.trim(), password);
+      } else {
+        const credential = await signInWithEmailAndPassword(clientAuth, email.trim(), password);
+        if (pendingProviderCredential) {
+          await linkWithCredential(credential.user, pendingProviderCredential);
+          setPendingProviderCredential(null);
+          setProfileMessage("Google has been linked to this account. You can now use either sign-in method.");
+        }
+      }
     } catch (cause) { setError(cause.code === "auth/email-already-in-use" ? "That email already has an account. Sign in instead." : cause.code === "auth/invalid-credential" ? "Email or password is incorrect." : cause.message || "We couldn’t complete that request."); }
     finally { setBusy(false); }
   };
@@ -82,8 +91,21 @@ export default function AccountForm() {
         "auth/operation-not-allowed": `Enable ${providerName === "google" ? "Google" : "Apple"} in Firebase Authentication to use this option.`,
         "auth/account-exists-with-different-credential": "An account already exists with this email. Sign in with its original method first.",
       };
-      setError(messages[cause.code] || cause.message || "We couldn’t complete social sign-in.");
+      if (cause.code === "auth/account-exists-with-different-credential") {
+        const credential = providerName === "google" ? GoogleAuthProvider.credentialFromError(cause) : OAuthProvider.credentialFromError(cause);
+        setPendingProviderCredential(credential);
+        setMode("signin");
+        setEmail(cause.customData?.email || email);
+        setError("This email already has an account. Sign in with your email and password below to link this provider.");
+      } else setError(messages[cause.code] || cause.message || "We couldn’t complete social sign-in.");
     } finally { setBusy(false); }
+  };
+
+  const resetPassword = async () => {
+    setError(""); setResetMessage("");
+    if (!email.trim()) { setError("Enter your email address first, then choose reset password."); return; }
+    setBusy(true);
+    try { await sendPasswordResetEmail(clientAuth, email.trim()); setResetMessage("Password reset email sent. Check your inbox and spam folder."); } catch (cause) { setError(cause.code === "auth/user-not-found" ? "No account was found with that email." : "We couldn’t send a reset email. Check the address and try again."); } finally { setBusy(false); }
   };
 
   const saveDetails = async (event) => {
@@ -107,8 +129,8 @@ export default function AccountForm() {
       <div className="social-auth-divider"><span>or use email</span></div>
       {mode === "create" && <><label>Full name<div className="input-with-icon"><UserRound size={17}/><input value={name} onChange={(event) => setName(event.target.value)} autoComplete="name" required placeholder="Your name"/></div></label><label>WhatsApp number<div className="input-with-icon"><span className="whatsapp-input-mark">W</span><input type="tel" value={whatsappNumber} onChange={(event) => setWhatsappNumber(event.target.value)} autoComplete="tel" minLength={7} maxLength={25} required placeholder="+234 803 123 4567"/></div><small className="field-support">We’ll use this number to send custom order prices and delivery updates you request.</small></label><label>Delivery address<div className="input-with-icon"><input className="address-input" value={address} onChange={(event) => setAddress(event.target.value)} autoComplete="street-address" required minLength={8} maxLength={300} placeholder="House number, street, area, city"/></div><small className="field-support">You can update this any time from your profile.</small></label></>}
       <label>Email address<div className="input-with-icon"><Mail size={17}/><input type="email" value={email} onChange={(event) => setEmail(event.target.value)} autoComplete="email" required placeholder="you@example.com"/></div></label>
-      <label>Password<div className="input-with-icon"><LockKeyhole size={17}/><input type="password" minLength={6} value={password} onChange={(event) => setPassword(event.target.value)} autoComplete={mode === "create" ? "new-password" : "current-password"} required placeholder="At least 6 characters"/></div></label>
-      {error && <p className="form-error" role="alert">{error}</p>}<button className="primary-button account-submit" disabled={busy}>{busy ? <><LoaderCircle className="spin" size={17}/> Please wait…</> : <>{mode === "create" ? "Create account" : "Sign in"} <ArrowRight size={17}/></>}</button>
+      <label>Password<div className="input-with-icon"><LockKeyhole size={17}/><input type="password" minLength={6} value={password} onChange={(event) => setPassword(event.target.value)} autoComplete={mode === "create" ? "new-password" : "current-password"} required placeholder="At least 6 characters"/></div></label>{mode === "signin" && <button type="button" className="password-reset-link" onClick={resetPassword} disabled={busy}>Forgot your password?</button>}
+      {error && <p className="form-error" role="alert">{error}</p>}{resetMessage && <p className="profile-message" role="status">{resetMessage}</p>}<button className="primary-button account-submit" disabled={busy}>{busy ? <><LoaderCircle className="spin" size={17}/> Please wait…</> : <>{mode === "create" ? "Create account" : "Sign in"} <ArrowRight size={17}/></>}</button>
       <p className="account-switch">{mode === "create" ? "Already have an account?" : "New to Stockly?"} <button type="button" onClick={() => { setMode(mode === "create" ? "signin" : "create"); setError(""); }}>{mode === "create" ? "Sign in" : "Create an account"}</button></p>
     </form>}
   </section></main></>;
