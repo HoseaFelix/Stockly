@@ -1,16 +1,22 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { createUserWithEmailAndPassword, GoogleAuthProvider, OAuthProvider, signInWithEmailAndPassword, signInWithPopup, signOut, updateProfile } from "firebase/auth";
 import { collection, doc, onSnapshot, query, where } from "firebase/firestore";
-import { Apple, ArrowRight, LoaderCircle, LockKeyhole, Mail, UserRound } from "lucide-react";
+import { ArrowRight, LoaderCircle, LockKeyhole, Mail, UserRound } from "lucide-react";
 import { clientAuth, clientDb, firebaseConfigured } from "../lib/firebase-client";
 import { useAuth } from "./AuthProvider";
 import MarketplaceHeader from "./MarketplaceHeader";
 
+function AppleLogo() {
+  return <svg className="apple-logo" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.81 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.08zM12.03 7.25C11.88 5.02 13.69 3.18 15.74 3c.28 2.58-2.34 4.52-3.71 4.25z"/></svg>;
+}
+
 export default function AccountForm() {
   const { user, loading } = useAuth();
+  const router = useRouter();
   const [mode, setMode] = useState("signin");
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
@@ -21,6 +27,12 @@ export default function AccountForm() {
   const [error, setError] = useState("");
   const [profileMessage, setProfileMessage] = useState("");
   const [orders, setOrders] = useState([]);
+
+  useEffect(() => {
+    if (!user || typeof window === "undefined") return;
+    const returnTo = new URLSearchParams(window.location.search).get("returnTo");
+    if (returnTo?.startsWith("/")) router.replace(returnTo);
+  }, [user, router]);
 
   useEffect(() => {
     if (!user || !clientDb) return;
@@ -90,7 +102,7 @@ export default function AccountForm() {
     {loading ? <p>Checking your account…</p> : user ? <><p>You’re signed in as <b>{user.email}</b>. Your account lets you save orders and receive custom order quotes.</p><div className="account-actions"><Link className="primary-button" href="/">Continue shopping <ArrowRight size={17}/></Link><Link className="simple-link" href="/cart">View basket</Link><button className="account-signout" type="button" onClick={() => signOut(clientAuth)}>Sign out</button></div><section className="profile-details"><h2>Your details</h2><p className="profile-hint">Keep your contact and delivery details up to date for orders.</p><form className="account-form" onSubmit={saveDetails}><label>Full name<div className="input-with-icon"><UserRound size={17}/><input value={name} onChange={(event) => setName(event.target.value)} autoComplete="name" required placeholder="Your name"/></div></label><label>WhatsApp number<div className="input-with-icon"><span className="whatsapp-input-mark">W</span><input type="tel" value={whatsappNumber} onChange={(event) => setWhatsappNumber(event.target.value)} autoComplete="tel" minLength={7} maxLength={25} required placeholder="+234 803 123 4567"/></div><small className="field-support">Include your country code, for example +234.</small></label><label>Delivery address<div className="input-with-icon"><input className="address-input" value={address} onChange={(event) => setAddress(event.target.value)} autoComplete="street-address" required minLength={8} maxLength={300} placeholder="House number, street, area, city"/></div><small className="field-support">Enter the address where you usually want orders delivered.</small></label><button className="primary-button account-submit" disabled={busy}>{busy ? "Saving…" : "Save details"}</button>{profileMessage && <p className="profile-message" role="status">{profileMessage}</p>}</form></section><section className="account-orders"><h2>Your orders</h2>{orders.length ? orders.map((order) => <Link className="account-order" href={`/orders/${order.id}`} key={order.id}><span><b>Order {order.id.slice(0, 8)}</b><small>{order.items?.length || 0} item types · ₦{Number(order.total || 0).toLocaleString("en-NG")}</small></span><span>{order.status?.replaceAll("_", " ") || "Processing"} <ArrowRight size={14}/></span></Link>) : <p>Your orders will appear here after checkout.</p>}</section></> : !firebaseConfigured ? <div className="setup-notice"><b>Account sign-in is waiting for Firebase setup.</b><p>Add the browser Firebase settings from <code>.env.example</code> to <code>.env.local</code>, then enable your preferred providers in Firebase Authentication.</p></div> : <form className="account-form" onSubmit={submit}>
       <div className="social-auth-buttons">
         <button type="button" className="social-auth-button" onClick={() => signInWithSocialProvider("google")} disabled={busy}><span className="google-mark" aria-hidden="true">G</span> Continue with Google</button>
-        <button type="button" className="social-auth-button" onClick={() => signInWithSocialProvider("apple")} disabled={busy}><Apple size={17}/> Continue with Apple</button>
+        <button type="button" className="social-auth-button" onClick={() => signInWithSocialProvider("apple")} disabled={busy}><AppleLogo/> Continue with Apple</button>
       </div>
       <div className="social-auth-divider"><span>or use email</span></div>
       {mode === "create" && <><label>Full name<div className="input-with-icon"><UserRound size={17}/><input value={name} onChange={(event) => setName(event.target.value)} autoComplete="name" required placeholder="Your name"/></div></label><label>WhatsApp number<div className="input-with-icon"><span className="whatsapp-input-mark">W</span><input type="tel" value={whatsappNumber} onChange={(event) => setWhatsappNumber(event.target.value)} autoComplete="tel" minLength={7} maxLength={25} required placeholder="+234 803 123 4567"/></div><small className="field-support">We’ll use this number to send custom order prices and delivery updates you request.</small></label><label>Delivery address<div className="input-with-icon"><input className="address-input" value={address} onChange={(event) => setAddress(event.target.value)} autoComplete="street-address" required minLength={8} maxLength={300} placeholder="House number, street, area, city"/></div><small className="field-support">You can update this any time from your profile.</small></label></>}

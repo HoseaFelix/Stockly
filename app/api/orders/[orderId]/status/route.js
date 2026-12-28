@@ -16,7 +16,7 @@ export async function GET(request, { params }) {
   const snapshot = await ref.get();
   if (!snapshot.exists || snapshot.data().userId !== user.uid) return json({ error: "Order not found." }, 404);
   let order = snapshot.data();
-  if (order.paymentStatus === "pending") {
+  if (order.paymentStatus === "pending" && order.paymentProvider !== "test_mode") {
     try {
       const payment = await queryOpayStatus(orderId);
       if (payment.status === "SUCCESS" && payment.amount?.currency === "NGN" && Number(payment.amount.total) === order.amountKobo) {

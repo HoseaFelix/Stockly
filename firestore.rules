@@ -8,7 +8,7 @@ service cloud.firestore {
       allow get, list: if request.auth != null
         && (resource.data.userId == request.auth.uid
           || (resource.data.assignedRiderId == request.auth.uid
-            && request.auth.token.role == 'rider'));
+            && request.auth.token.role in ['rider', 'staff', 'admin', 'superadmin']));
       allow create, update, delete: if false;
     }
     match /users/{userId} {

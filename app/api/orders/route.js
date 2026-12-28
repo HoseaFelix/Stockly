@@ -2,7 +2,6 @@ import { FieldValue } from "firebase-admin/firestore";
 import { findGood, getGoodVariant, deliveryFee } from "../../../data/catalog";
 import { getAdminFirestore } from "../../../lib/firebase-admin";
 import { authenticateRequest } from "../../../lib/server-auth";
-import { createOpayCashier, opayConfigured } from "../../../lib/opay";
 
 function json(body, status = 200) { return Response.json(body, { status, headers: { "Cache-Control": "no-store" } }); }
 
@@ -10,7 +9,6 @@ export async function POST(request) {
   let user;
   try { user = await authenticateRequest(request); } catch (error) { if (error.message === "FIREBASE_NOT_CONFIGURED") return json({ error: "Firebase Admin credentials are not configured on the server." }, 503); }
   if (!user) return json({ error: "Sign in to place an order." }, 401);
-  if (!opayConfigured()) return json({ error: "OPay is not configured yet. Add the merchant credentials and public site URL first." }, 503);
   if (!Number.isFinite(deliveryFee)) return json({ error: "Delivery pricing has not been configured yet." }, 409);
   const db = getAdminFirestore();
   if (!db) return json({ error: "Firebase Admin credentials are not configured on the server." }, 503);
@@ -50,9 +48,10 @@ export async function POST(request) {
     total,
     amountKobo,
     currency: "NGN",
-    paymentProvider: "opay",
-    paymentStatus: "pending",
-    status: "awaiting_payment",
+    paymentProvider: "test_mode",
+    paymentStatus: "bypassed",
+    status: "confirmed",
+    deliveryPin: String(Math.floor(1000 + Math.random() * 9000)),
     assignedRiderId: null,
     riderLocation: null,
     createdAt: FieldValue.serverTimestamp(),
@@ -60,11 +59,8 @@ export async function POST(request) {
   };
   try {
     await orderRef.set(order);
-    const payment = await createOpayCashier({ reference: orderRef.id, amountKobo, name: order.customer.name, email: order.customer.email, phone, productName: `Stockly order ${orderRef.id}`, productDescription: `${orderItems.length} item types · NGN ${total.toLocaleString("en-NG")}` });
-    await orderRef.update({ paymentOrderNo: payment.orderNo || null, cashierUrl: payment.cashierUrl, updatedAt: FieldValue.serverTimestamp() });
-    return json({ orderId: orderRef.id, cashierUrl: payment.cashierUrl }, 201);
+    return json({ orderId: orderRef.id, paymentBypassed: true }, 201);
   } catch (error) {
-    await orderRef.set({ paymentStatus: "setup_failed", status: "payment_setup_failed", paymentError: error.message === "OPAY_NOT_CONFIGURED" ? "OPay not configured" : "OPay payment initialization failed", updatedAt: FieldValue.serverTimestamp() }, { merge: true });
-    return json({ error: "We couldn’t open OPay checkout. Your basket is safe; please try again." }, 502);
+    return json({ error: "We couldn’t create the order. Please try again." }, 502);
   }
 }

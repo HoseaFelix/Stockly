@@ -23,3 +23,13 @@ export async function POST(request) {
   await db.collection("users").doc(user.uid).set({ name, whatsappNumber, address, email: user.email || "", updatedAt: FieldValue.serverTimestamp() }, { merge: true });
   return json({ success: true });
 }
+
+export async function GET(request) {
+  let user;
+  try { user = await authenticateRequest(request); } catch { return Response.json({ error: "Firebase is not configured yet." }, { status: 503 }); }
+  if (!user) return Response.json({ error: "Sign in to view your profile." }, { status: 401 });
+  const db = getAdminFirestore();
+  if (!db) return Response.json({ error: "Firebase is not configured yet." }, { status: 503 });
+  const snapshot = await db.collection("users").doc(user.uid).get();
+  return Response.json(snapshot.exists ? snapshot.data() : { email: user.email || "" }, { headers: { "Cache-Control": "no-store" } });
+}

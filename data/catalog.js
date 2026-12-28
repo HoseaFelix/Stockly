@@ -153,7 +153,7 @@ export const stores = [
   },
 ];
 
-export const deliveryFee = null; // Set a number in NGN before enabling checkout.
+export const deliveryFee = 0; // Payment is bypassed in test mode. Set delivery pricing before launch.
 
 export function getAllStoreGoods() {
   return stores.flatMap((store) => store.goods.map((good) => ({ ...good, storeId: store.id, storeName: store.name, source: "store" })));
