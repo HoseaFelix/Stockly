@@ -1,35 +1,42 @@
-import { FieldValue, Timestamp } from "firebase-admin/firestore";
+import { FieldValue } from "firebase-admin/firestore";
 import { getAdminAuth, getAdminFirestore } from "../../../lib/firebase-admin";
 import { adminRoles, getAccountRole } from "../../../lib/admin";
 
 const json = (body, status = 200) => Response.json(body, { status, headers: { "Cache-Control": "no-store" } });
 
 export async function GET(request) {
-  const { authenticateRequest } = await import("../../../lib/server-auth");
-  const user = await authenticateRequest(request);
-  if (!user) return json({ error: "Sign in required." }, 401);
-  const role = await getAccountRole(user);
-  if (!role) return json({ role: null, orders: [], users: [] });
-  if (!["superadmin", "admin", "staff"].includes(role)) return json({ error: "This account cannot view the admin dashboard." }, 403);
-  const access = { user, role };
-  const db = getAdminFirestore();
-  if (!db) return json({ error: "Firebase Admin is not configured." }, 503);
+  try {
+    const { authenticateRequest } = await import("../../../lib/server-auth");
+    const user = await authenticateRequest(request);
+    if (!user) return json({ error: "Sign in required." }, 401);
+    const role = await getAccountRole(user);
+    if (!role) return json({ role: null, orders: [], users: [] });
+    if (!["superadmin", "admin", "staff"].includes(role)) return json({ error: "This account cannot view the admin dashboard." }, 403);
+    const access = { user, role };
+    const db = getAdminFirestore();
+    if (!db) return json({ error: "Firebase Admin is not configured." }, 503);
   const monthStart = new Date(); monthStart.setHours(0, 0, 0, 0); monthStart.setDate(1);
   const ordersRef = db.collection("orders");
   const history = new URL(request.url).searchParams.get("history") === "all";
-  const count = async (query) => (await query.count().get()).data().count;
+  const allOrderSnapshot = await ordersRef.orderBy("createdAt", "desc").limit(10000).get();
+  const orderData = allOrderSnapshot.docs.map((item) => item.data());
+  const fallbackCount = (predicate) => orderData.filter(predicate).length;
   const [orders, profiles, authUsers, allOrders, monthOrders, pendingOrders, deliveredOrders] = await Promise.all([
     ordersRef.orderBy("createdAt", "desc").limit(history ? 1000 : 100).get(),
     db.collection("users").limit(1000).get(),
     getAdminAuth().listUsers(1000),
-    count(ordersRef),
-    count(ordersRef.where("createdAt", ">=", Timestamp.fromDate(monthStart))),
-    count(ordersRef.where("status", "in", ["confirmed", "preparing", "rider_assigned", "going_to_pickup", "picked_up", "delivering"])),
-    count(ordersRef.where("status", "==", "delivered")),
+    Promise.resolve(orderData.length),
+    Promise.resolve(fallbackCount((order) => order.createdAt?.toDate?.() >= monthStart)),
+    Promise.resolve(fallbackCount((order) => ["confirmed", "preparing", "rider_assigned", "going_to_pickup", "picked_up", "delivering"].includes(order.status))),
+    Promise.resolve(fallbackCount((order) => order.status === "delivered")),
   ]);
   const profileMap = new Map(profiles.docs.map((item) => [item.id, item.data()]));
   const users = authUsers.users.map((account) => ({ id: account.uid, email: account.email || "", name: account.displayName || profileMap.get(account.uid)?.name || "", role: profileMap.get(account.uid)?.role || account.customClaims?.role || "customer", address: profileMap.get(account.uid)?.address || "", whatsappNumber: profileMap.get(account.uid)?.whatsappNumber || "", disabled: account.disabled, emailVerified: account.emailVerified, createdAt: account.metadata.creationTime || null, lastSignInAt: account.metadata.lastSignInTime || null }));
   return json({ role: access.role, orders: orders.docs.map((item) => ({ id: item.id, ...item.data() })), users, stats: { allTime: allOrders, thisMonth: monthOrders, pending: pendingOrders, delivered: deliveredOrders, active: allOrders - deliveredOrders } });
+  } catch (error) {
+    console.error("ADMIN_GET_FAILED", error);
+    return json({ error: "Admin data could not be loaded. Check the Firebase Admin environment variables and Firestore access." }, 503);
+  }
 }
 
 export async function POST(request) {
